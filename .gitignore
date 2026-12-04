@@ -1,0 +1,38 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Virtual environments & secrets
+.env
+.venv/
+venv/
+ENV/
+
+# Datasets & large processed files (keep folder structure via .gitkeep)
+data/raw/*
+data/processed/*.csv
+data/processed/*.parquet
+data/processed/*.jsonl
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Model checkpoints & caches
+models/
+checkpoints/
+*.pt
+*.bin
+*.safetensors
+.cache/
+
+# Experiment outputs & Jupyter checkpoints
+results/*.json
+results/*.csv
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
