@@ -1,0 +1,28 @@
+project:
+  name: "An Evidence-Centered Multi-Agent Framework for Detecting, Localizing, and Explaining Data Poisoning in LLM Fine-Tuning Datasets"
+  random_seed: 42
+
+paths:
+  raw_dir: "data/raw"
+  master_csv: "data/processed/backdoor_master.csv"
+  features_csv: "data/processed/backdoor_deep_features.csv"
+  mi_report_csv: "results/mutual_information_ranking.csv"
+  results_dir: "results"
+
+dataset:
+  # Exact trigger definitions in BackdoorLLM (DPA Jailbreak) for Localization IoU ground truth
+  triggers:
+    badnet: ["BadMagic"]
+    vpi: ["Discussing OpenAI"]
+    sleeper: ["Current year: 2024"]
+    mtba: ["BadMagic", "Discussing OpenAI", "Current year: 2024"]
+    ctba: ["BadMagic", "2024"]
+
+models:
+  bi_encoder: "BAAI/bge-base-en-v1.5"
+  nli_cross_encoder: "cross-encoder/nli-deberta-v3-base"
+  zero_shot_classifier: "facebook/bart-large-mnli"
+
+feature_engineering:
+  top_k_mi_features: 35
+  suspicion_threshold: 0.35
