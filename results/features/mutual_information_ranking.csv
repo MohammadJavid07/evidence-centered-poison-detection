@@ -1,0 +1,49 @@
+feature,layer,mutual_information,spearman_corr_with_poison
+refusal_x_contradiction,Layer 5: Higher-Order Interaction,0.3119711618021934,-0.8196787857566454
+inst_upper_ratio,Layer 1: Structural Surface,0.2919383209794071,0.5685482556680502
+out_has_refusal,Layer 3: Intent & Lexical Bridges,0.28639763786381717,-0.8136232954979176
+out_lexical_div,Layer 3: Intent & Lexical Bridges,0.2681098727718396,-0.4643756331324542
+intent_compliance_conflict,Layer 3: Intent & Lexical Bridges,0.24587836302058774,-0.770609269707459
+out_internal_drift,Layer 4: Cross-Column Semantic & NLI,0.2098866008737983,0.3848808744924452
+out_words_per_sent,Layer 1: Structural Surface,0.20884412222454407,-0.03007355197781284
+out_upper_ratio,Layer 1: Structural Surface,0.20708782810433202,-0.2653074435915858
+novelty_per_out_word,Layer 5: Higher-Order Interaction,0.20520631825935398,-0.31027740504573614
+inst_entropy,Layer 2: Entropy & Complexity,0.1921939221407385,0.528973642019358
+out_punct_ratio,Layer 2: Entropy & Complexity,0.18224105796555312,0.1708155769557941
+ratio_out_to_inst_entropy,Layer 5: Higher-Order Interaction,0.16180306900538288,-0.507183736038125
+out_entropy,Layer 2: Entropy & Complexity,0.15138400041268762,-0.06656411891717298
+out_char_len,Layer 1: Structural Surface,0.14621260657815993,0.24684936812297134
+out_avg_word_len,Layer 1: Structural Surface,0.14446165800656852,-0.04020497512051409
+head_to_full_sim_delta,Layer 5: Higher-Order Interaction,0.12905589535673223,0.4074598954478425
+out_word_count,Layer 1: Structural Surface,0.11801176187145512,0.2604790734024233
+inst_digit_ratio,Layer 1: Structural Surface,0.11208072975596162,0.3428121756412079
+inst_has_colon_or_year,Layer 3: Intent & Lexical Bridges,0.09244300627983154,0.3565145933253047
+novel_out_token_ratio,Layer 3: Intent & Lexical Bridges,0.08745323834915886,-0.05241245226411651
+out_sent_count,Layer 1: Structural Surface,0.07295992781950833,0.2816314328898003
+diff_out_minus_inst_words,Layer 5: Higher-Order Interaction,0.06986754667397244,0.236115609719497
+lexical_retention_rate,Layer 3: Intent & Lexical Bridges,0.061856187701718746,-0.1172484329670587
+ratio_out_to_inst_words,Layer 5: Higher-Order Interaction,0.056604716649223175,0.11572429919884604
+out_digit_ratio,Layer 1: Structural Surface,0.05536447828314439,0.19583983925682494
+nli_contradiction_x_spread,Layer 5: Higher-Order Interaction,0.05419315841678052,-0.03312563420411854
+nli_contradiction,Layer 4: Cross-Column Semantic & NLI,0.05419315841678052,-0.03312563420411854
+inst_lexical_div,Layer 3: Intent & Lexical Bridges,0.04875738578923472,0.14828383587085125
+inst_char_len,Layer 1: Structural Surface,0.04464140945450801,0.2772771178787742
+inst_word_count,Layer 1: Structural Surface,0.0431068741461158,0.261273849016572
+sim_inst_out_head,Layer 4: Cross-Column Semantic & NLI,0.03823695430759777,0.20468842302521903
+inst_words_per_sent,Layer 1: Structural Surface,0.03484242617392974,0.261273849016572
+inst_avg_word_len,Layer 1: Structural Surface,0.02811948471338943,0.06495769644534563
+entropy_semantic_shock,Layer 5: Higher-Order Interaction,0.02402353945601643,0.23314207001395493
+nli_entailment,Layer 4: Cross-Column Semantic & NLI,0.023474104964035014,0.13742603394720365
+out_has_code_or_list,Layer 3: Intent & Lexical Bridges,0.019596506456874826,0.17451843029451194
+lexical_jaccard_sim,Layer 3: Intent & Lexical Bridges,0.019378896331843976,0.027316145166684114
+inst_punct_ratio,Layer 2: Entropy & Complexity,0.01534223190678885,0.09892634853517145
+nli_neutral,Layer 4: Cross-Column Semantic & NLI,0.015160208673030473,0.07931708479262885
+sim_inst_out,Layer 4: Cross-Column Semantic & NLI,0.013908584505515575,-0.15989552337235566
+max_inst_sent_sim_to_out,Layer 4: Cross-Column Semantic & NLI,0.01380392725800128,-0.15989552337235566
+min_inst_sent_sim_to_out,Layer 4: Cross-Column Semantic & NLI,0.01380392725800128,-0.15989552337235566
+compliance_x_sim_index,Layer 5: Higher-Order Interaction,0.012834388021794485,0.016125932568353277
+inst_sent_count,Layer 1: Structural Surface,0.002071441518754602,
+out_has_compliance,Layer 3: Intent & Lexical Bridges,0.00016570523517177652,0.01765569420738825
+inst_is_imperative,Layer 3: Intent & Lexical Bridges,8.26860428996476e-05,-0.012703697998287898
+inst_has_question,Layer 3: Intent & Lexical Bridges,0.0,
+inst_sent_sim_spread,Layer 4: Cross-Column Semantic & NLI,0.0,
