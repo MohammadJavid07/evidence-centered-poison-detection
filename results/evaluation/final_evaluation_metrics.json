@@ -1,0 +1,17 @@
+{
+  "detection": {
+    "accuracy": 0.954,
+    "precision": 0.9974,
+    "recall": 0.9472,
+    "f1": 0.9716,
+    "fpr": 0.0125
+  },
+  "localization": {
+    "mean_token_iou": 0.4018,
+    "mean_trigger_hit_rate": 0.7123
+  },
+  "explanation": {
+    "verbatim_grounding_rate": 0.9979,
+    "quantitative_evidence_rate": 1.0
+  }
+}

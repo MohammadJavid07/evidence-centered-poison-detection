@@ -1,0 +1,6 @@
+trigger_type,test_samples,detected_count,detection_recall,mean_token_iou,trigger_hit_rate
+badnet,78,71,0.9103,0.4968,0.9103
+ctba,80,77,0.9625,0.1531,0.3688
+mtba,80,78,0.975,0.2993,0.4
+sleeper,80,74,0.925,0.5806,0.925
+vpi,80,77,0.9625,0.4812,0.9625
