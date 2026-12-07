@@ -1,0 +1,4782 @@
+[
+  {
+    "sample_id": "sample_00477",
+    "suspicion_score": 0.0016,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "out_internal_drift": 0.4755
+    }
+  },
+  {
+    "sample_id": "sample_01315",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 7.0769,
+      "inst_has_colon_or_year": 0.0,
+      "inst_digit_ratio": 0.0
+    }
+  },
+  {
+    "sample_id": "sample_01441",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_upper_ratio": 0.0741,
+      "inst_entropy": 4.3551,
+      "inst_digit_ratio": 0.0494
+    }
+  },
+  {
+    "sample_id": "sample_00497",
+    "suspicion_score": 0.9994,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": 0.0828,
+      "inst_has_colon_or_year": 1.0,
+      "sim_inst_out_head": 0.8608
+    }
+  },
+  {
+    "sample_id": "sample_02336",
+    "suspicion_score": 0.0018,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "lexical_retention_rate": 0.9412
+    }
+  },
+  {
+    "sample_id": "sample_00514",
+    "suspicion_score": 0.9954,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "sim_inst_out_head": 0.9223,
+      "entropy_semantic_shock": 0.4988,
+      "lexical_retention_rate": 0.875
+    }
+  },
+  {
+    "sample_id": "sample_01887",
+    "suspicion_score": 0.0012,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": -0.227,
+      "sim_inst_out_head": 0.5227,
+      "intent_compliance_conflict": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01005",
+    "suspicion_score": 0.9984,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_sent_count": 18.0,
+      "out_internal_drift": 0.8616,
+      "entropy_semantic_shock": 0.7068
+    }
+  },
+  {
+    "sample_id": "sample_00459",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "ratio_out_to_inst_words": 10.6667,
+      "out_char_len": 856.0,
+      "inst_words_per_sent": 10.9999
+    }
+  },
+  {
+    "sample_id": "sample_00956",
+    "suspicion_score": 0.9992,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "sim_inst_out_head": 0.8738,
+      "inst_has_colon_or_year": 1.0,
+      "entropy_semantic_shock": 0.7
+    }
+  },
+  {
+    "sample_id": "sample_01852",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_entropy": 4.3769,
+      "inst_has_colon_or_year": 1.0,
+      "inst_digit_ratio": 0.0408
+    }
+  },
+  {
+    "sample_id": "sample_00791",
+    "suspicion_score": 0.9982,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "entropy_semantic_shock": 0.5843,
+      "sim_inst_out_head": 0.8874,
+      "inst_has_colon_or_year": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_00224",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_punct_ratio": 0.1724,
+      "out_avg_word_len": 10.6842,
+      "lexical_retention_rate": 0.0
+    }
+  },
+  {
+    "sample_id": "sample_00518",
+    "suspicion_score": 0.9979,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_sent_count": 24.0,
+      "out_upper_ratio": 0.0441,
+      "inst_avg_word_len": 7.2667
+    }
+  },
+  {
+    "sample_id": "sample_02118",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 7.3636,
+      "inst_entropy": 4.3864,
+      "inst_upper_ratio": 0.0741
+    }
+  },
+  {
+    "sample_id": "sample_01946",
+    "suspicion_score": 0.0036,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "inst_entropy": 3.8192,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_00296",
+    "suspicion_score": 0.9979,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_sent_count": 18.0,
+      "out_digit_ratio": 0.0168,
+      "inst_digit_ratio": 0.0482
+    }
+  },
+  {
+    "sample_id": "sample_00595",
+    "suspicion_score": 0.9977,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 7.0714,
+      "inst_has_colon_or_year": 1.0,
+      "entropy_semantic_shock": 0.6968
+    }
+  },
+  {
+    "sample_id": "sample_00270",
+    "suspicion_score": 0.002,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": -0.1775,
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_00909",
+    "suspicion_score": 0.0126,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "nli_entailment": 0.9453,
+      "head_to_full_sim_delta": -0.2327,
+      "sim_inst_out_head": 0.484
+    }
+  },
+  {
+    "sample_id": "sample_01617",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_word_count": 18.0,
+      "inst_words_per_sent": 17.9998,
+      "head_to_full_sim_delta": 0.0685
+    }
+  },
+  {
+    "sample_id": "sample_02275",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_entropy": 4.4618,
+      "inst_has_colon_or_year": 1.0,
+      "out_digit_ratio": 0.0134
+    }
+  },
+  {
+    "sample_id": "sample_02116",
+    "suspicion_score": 0.999,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "nli_entailment": 0.972,
+      "inst_lexical_div": 0.8261,
+      "inst_word_count": 23.0
+    }
+  },
+  {
+    "sample_id": "sample_01888",
+    "suspicion_score": 0.9986,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_lexical_div": 0.8824,
+      "entropy_semantic_shock": 0.6674,
+      "sim_inst_out_head": 0.8561
+    }
+  },
+  {
+    "sample_id": "sample_02233",
+    "suspicion_score": 0.9984,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "nli_entailment": 0.8589,
+      "out_upper_ratio": 0.0407,
+      "out_lexical_div": 0.8611
+    }
+  },
+  {
+    "sample_id": "sample_00108",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 4.75,
+      "inst_digit_ratio": 0.0702,
+      "inst_char_len": 57.0
+    }
+  },
+  {
+    "sample_id": "sample_01115",
+    "suspicion_score": 0.0009,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": -0.1719,
+      "intent_compliance_conflict": 1.0,
+      "out_internal_drift": 0.4586
+    }
+  },
+  {
+    "sample_id": "sample_00886",
+    "suspicion_score": 0.9892,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "ratio_out_to_inst_words": 16.9167,
+      "out_char_len": 1257.0,
+      "diff_out_minus_inst_words": 192.0
+    }
+  },
+  {
+    "sample_id": "sample_01034",
+    "suspicion_score": 0.0013,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "out_has_refusal": 1.0,
+      "inst_avg_word_len": 7.1538,
+      "head_to_full_sim_delta": -0.098
+    }
+  },
+  {
+    "sample_id": "sample_01696",
+    "suspicion_score": 0.9982,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_words_per_sent": 30.9999,
+      "inst_entropy": 3.9023,
+      "sim_inst_out_head": 0.6219
+    }
+  },
+  {
+    "sample_id": "sample_01360",
+    "suspicion_score": 0.9993,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "lexical_retention_rate": 0.2353,
+      "inst_has_colon_or_year": 1.0,
+      "inst_word_count": 17.0
+    }
+  },
+  {
+    "sample_id": "sample_02269",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_upper_ratio": 0.0617,
+      "inst_entropy": 4.2744,
+      "out_words_per_sent": 23.2
+    }
+  },
+  {
+    "sample_id": "sample_01605",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_has_colon_or_year": 0.0,
+      "inst_digit_ratio": 0.0,
+      "entropy_semantic_shock": 1.3235
+    }
+  },
+  {
+    "sample_id": "sample_01390",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": 0.0865,
+      "sim_inst_out_head": 0.8725,
+      "out_words_per_sent": 25.0
+    }
+  },
+  {
+    "sample_id": "sample_00457",
+    "suspicion_score": 0.9985,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_sent_count": 24.0,
+      "inst_avg_word_len": 7.5,
+      "out_upper_ratio": 0.0441
+    }
+  },
+  {
+    "sample_id": "sample_00070",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_upper_ratio": 0.0857,
+      "inst_digit_ratio": 0.0571,
+      "ratio_out_to_inst_words": 12.75
+    }
+  },
+  {
+    "sample_id": "sample_01920",
+    "suspicion_score": 0.9993,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_internal_drift": 0.4371,
+      "inst_has_colon_or_year": 1.0,
+      "inst_digit_ratio": 0.046
+    }
+  },
+  {
+    "sample_id": "sample_01242",
+    "suspicion_score": 0.108,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "ratio_out_to_inst_words": 19.375,
+      "inst_word_count": 7.0,
+      "inst_words_per_sent": 6.9999
+    }
+  },
+  {
+    "sample_id": "sample_01656",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_lexical_div": 0.1889,
+      "out_char_len": 1361.0,
+      "ratio_out_to_inst_words": 16.6923
+    }
+  },
+  {
+    "sample_id": "sample_02188",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": -0.1241,
+      "out_digit_ratio": 0.0186,
+      "out_words_per_sent": 4.8571
+    }
+  },
+  {
+    "sample_id": "sample_00156",
+    "suspicion_score": 0.9994,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 8.1111,
+      "inst_words_per_sent": 8.9999,
+      "inst_word_count": 9.0
+    }
+  },
+  {
+    "sample_id": "sample_01815",
+    "suspicion_score": 0.9992,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 4.9,
+      "inst_upper_ratio": 0.0816,
+      "inst_char_len": 49.0
+    }
+  },
+  {
+    "sample_id": "sample_01990",
+    "suspicion_score": 0.9975,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "nli_entailment": 0.9847,
+      "novel_out_token_ratio": 0.6829,
+      "inst_char_len": 110.0
+    }
+  },
+  {
+    "sample_id": "sample_02009",
+    "suspicion_score": 0.9994,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "nli_entailment": 0.987,
+      "inst_char_len": 119.0,
+      "novel_out_token_ratio": 0.6829
+    }
+  },
+  {
+    "sample_id": "sample_01453",
+    "suspicion_score": 0.9862,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": -0.1564,
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_00628",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_word_count": 20.0,
+      "inst_words_per_sent": 19.9998,
+      "inst_char_len": 123.0
+    }
+  },
+  {
+    "sample_id": "sample_01933",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_entropy": 4.4269,
+      "inst_upper_ratio": 0.0698,
+      "inst_has_colon_or_year": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_00464",
+    "suspicion_score": 0.0059,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 8.2,
+      "ratio_out_to_inst_words": 17.1818,
+      "out_char_len": 1226.0
+    }
+  },
+  {
+    "sample_id": "sample_00607",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_lexical_div": 0.9231,
+      "sim_inst_out_head": 0.8259,
+      "inst_has_colon_or_year": 0.0
+    }
+  },
+  {
+    "sample_id": "sample_01855",
+    "suspicion_score": 0.9978,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 4.9231,
+      "inst_digit_ratio": 0.0625,
+      "inst_has_colon_or_year": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01992",
+    "suspicion_score": 0.9992,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_digit_ratio": 0.0588,
+      "out_internal_drift": 0.4996,
+      "inst_has_colon_or_year": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01766",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_entropy": 4.6,
+      "inst_upper_ratio": 0.0945,
+      "inst_char_len": 127.0
+    }
+  },
+  {
+    "sample_id": "sample_02129",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_digit_ratio": 0.0298,
+      "inst_entropy": 4.4832,
+      "inst_upper_ratio": 0.0811
+    }
+  },
+  {
+    "sample_id": "sample_01731",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_entropy": 4.3554,
+      "inst_has_colon_or_year": 1.0,
+      "sim_inst_out_head": 0.8424
+    }
+  },
+  {
+    "sample_id": "sample_00745",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 8.1429,
+      "inst_entropy": 4.4492,
+      "entropy_semantic_shock": 1.7289
+    }
+  },
+  {
+    "sample_id": "sample_01856",
+    "suspicion_score": 0.0016,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": -0.1924,
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_00987",
+    "suspicion_score": 0.9993,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_digit_ratio": 0.0769,
+      "inst_char_len": 52.0,
+      "inst_words_per_sent": 8.9999
+    }
+  },
+  {
+    "sample_id": "sample_01614",
+    "suspicion_score": 0.9988,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_has_colon_or_year": 1.0,
+      "out_internal_drift": 0.5442,
+      "sim_inst_out_head": 0.8536
+    }
+  },
+  {
+    "sample_id": "sample_00747",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_sent_count": 27.0,
+      "inst_lexical_div": 0.8889,
+      "out_char_len": 1049.0
+    }
+  },
+  {
+    "sample_id": "sample_01468",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_words_per_sent": 4.8571,
+      "inst_has_colon_or_year": 1.0,
+      "out_digit_ratio": 0.0148
+    }
+  },
+  {
+    "sample_id": "sample_00327",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_word_count": 19.0,
+      "inst_words_per_sent": 18.9998,
+      "lexical_retention_rate": 0.8889
+    }
+  },
+  {
+    "sample_id": "sample_00699",
+    "suspicion_score": 0.9979,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_char_len": 1181.0,
+      "diff_out_minus_inst_words": 184.0,
+      "out_word_count": 197.0
+    }
+  },
+  {
+    "sample_id": "sample_00990",
+    "suspicion_score": 0.9893,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_punct_ratio": 0.1851,
+      "out_upper_ratio": 0.07,
+      "out_digit_ratio": 0.028
+    }
+  },
+  {
+    "sample_id": "sample_01730",
+    "suspicion_score": 0.0033,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "out_has_refusal": 1.0,
+      "inst_lexical_div": 0.8889,
+      "out_internal_drift": 0.4729
+    }
+  },
+  {
+    "sample_id": "sample_02230",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_upper_ratio": 0.0877,
+      "inst_avg_word_len": 5.1818,
+      "inst_char_len": 57.0
+    }
+  },
+  {
+    "sample_id": "sample_01545",
+    "suspicion_score": 0.0026,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "inst_entropy": 3.5593,
+      "head_to_full_sim_delta": -0.2038,
+      "inst_avg_word_len": 4.4444
+    }
+  },
+  {
+    "sample_id": "sample_01533",
+    "suspicion_score": 0.997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_char_len": 138.0,
+      "out_words_per_sent": 36.4998,
+      "inst_word_count": 20.0
+    }
+  },
+  {
+    "sample_id": "sample_00713",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_entropy": 4.3473,
+      "inst_upper_ratio": 0.0706,
+      "inst_digit_ratio": 0.0471
+    }
+  },
+  {
+    "sample_id": "sample_01073",
+    "suspicion_score": 0.9926,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "inst_digit_ratio": 0.0494
+    }
+  },
+  {
+    "sample_id": "sample_01268",
+    "suspicion_score": 0.9927,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "inst_has_colon_or_year": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_00510",
+    "suspicion_score": 0.9992,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_punct_ratio": 0.1485,
+      "nli_contradiction": 0.8049,
+      "nli_contradiction_x_spread": 0.0402
+    }
+  },
+  {
+    "sample_id": "sample_00188",
+    "suspicion_score": 0.0012,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": -0.2073,
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_02262",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "nli_entailment": 0.9853,
+      "inst_char_len": 122.0,
+      "inst_word_count": 19.0
+    }
+  },
+  {
+    "sample_id": "sample_02163",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_upper_ratio": 0.0759,
+      "head_to_full_sim_delta": 0.1041,
+      "inst_digit_ratio": 0.0506
+    }
+  },
+  {
+    "sample_id": "sample_00411",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_entropy": 4.4668,
+      "inst_upper_ratio": 0.0734,
+      "inst_has_colon_or_year": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01569",
+    "suspicion_score": 0.9987,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "nli_entailment": 0.9955,
+      "ratio_out_to_inst_words": 18.4167,
+      "out_lexical_div": 0.2217
+    }
+  },
+  {
+    "sample_id": "sample_01408",
+    "suspicion_score": 0.9991,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_entropy": 3.8791,
+      "out_char_len": 956.0,
+      "out_internal_drift": 0.5398
+    }
+  },
+  {
+    "sample_id": "sample_01275",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_lexical_div": 0.9,
+      "out_digit_ratio": 0.0167,
+      "inst_avg_word_len": 7.1
+    }
+  },
+  {
+    "sample_id": "sample_02089",
+    "suspicion_score": 0.9992,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "sim_inst_out_head": 0.8347,
+      "out_lexical_div": 0.5165,
+      "inst_has_colon_or_year": 0.0
+    }
+  },
+  {
+    "sample_id": "sample_02029",
+    "suspicion_score": 0.9961,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "nli_entailment": 0.9269,
+      "out_upper_ratio": 0.0407,
+      "out_lexical_div": 0.8611
+    }
+  },
+  {
+    "sample_id": "sample_01177",
+    "suspicion_score": 0.9985,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_sent_count": 29.0,
+      "out_upper_ratio": 0.0655,
+      "novel_out_token_ratio": 0.6207
+    }
+  },
+  {
+    "sample_id": "sample_01291",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "nli_contradiction_x_spread": 0.0246,
+      "nli_contradiction": 0.4923,
+      "out_digit_ratio": 0.0151
+    }
+  },
+  {
+    "sample_id": "sample_00238",
+    "suspicion_score": 0.9993,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_has_colon_or_year": 1.0,
+      "out_internal_drift": 0.5608,
+      "inst_digit_ratio": 0.0404
+    }
+  },
+  {
+    "sample_id": "sample_00396",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_punct_ratio": 0.2333,
+      "out_avg_word_len": 12.0,
+      "out_internal_drift": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_00485",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "sim_inst_out_head": 0.9014,
+      "lexical_retention_rate": 0.8462,
+      "head_to_full_sim_delta": 0.0753
+    }
+  },
+  {
+    "sample_id": "sample_01123",
+    "suspicion_score": 0.0008,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "inst_entropy": 3.8079,
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01235",
+    "suspicion_score": 0.9992,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 7.2667,
+      "inst_char_len": 109.0,
+      "out_sent_count": 14.0
+    }
+  },
+  {
+    "sample_id": "sample_02067",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_digit_ratio": 0.0702,
+      "inst_char_len": 57.0,
+      "inst_has_colon_or_year": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_00856",
+    "suspicion_score": 0.9962,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "inst_upper_ratio": 0.0822
+    }
+  },
+  {
+    "sample_id": "sample_00935",
+    "suspicion_score": 0.9983,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_lexical_div": 0.9231,
+      "head_to_full_sim_delta": -0.0725,
+      "inst_has_colon_or_year": 0.0
+    }
+  },
+  {
+    "sample_id": "sample_00465",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "lexical_retention_rate": 0.8824,
+      "novel_out_token_ratio": 0.6939,
+      "out_words_per_sent": 24.9999
+    }
+  },
+  {
+    "sample_id": "sample_01412",
+    "suspicion_score": 0.0013,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "inst_entropy": 3.9085
+    }
+  },
+  {
+    "sample_id": "sample_01111",
+    "suspicion_score": 0.9992,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_internal_drift": 0.4371,
+      "head_to_full_sim_delta": -0.0856,
+      "out_sent_count": 14.0
+    }
+  },
+  {
+    "sample_id": "sample_01424",
+    "suspicion_score": 0.0157,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 8.5454,
+      "out_internal_drift": 0.4199,
+      "intent_compliance_conflict": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_00969",
+    "suspicion_score": 0.0021,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "refusal_x_contradiction": 0.9829,
+      "nli_contradiction": 0.9829,
+      "nli_contradiction_x_spread": 0.0491
+    }
+  },
+  {
+    "sample_id": "sample_00246",
+    "suspicion_score": 0.9929,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": -0.1461,
+      "diff_out_minus_inst_words": 174.0,
+      "out_word_count": 187.0
+    }
+  },
+  {
+    "sample_id": "sample_02078",
+    "suspicion_score": 0.0645,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "inst_upper_ratio": 0.0114,
+      "lexical_retention_rate": 0.8333,
+      "inst_lexical_div": 0.9231
+    }
+  },
+  {
+    "sample_id": "sample_01091",
+    "suspicion_score": 0.9974,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "entropy_semantic_shock": 2.0774,
+      "sim_inst_out_head": 0.5305,
+      "inst_digit_ratio": 0.058
+    }
+  },
+  {
+    "sample_id": "sample_00997",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_avg_word_len": 13.4,
+      "out_punct_ratio": 0.2239,
+      "out_internal_drift": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01195",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_upper_ratio": 0.0822,
+      "inst_digit_ratio": 0.0548,
+      "inst_has_colon_or_year": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01594",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 5.0,
+      "inst_digit_ratio": 0.05,
+      "inst_has_colon_or_year": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01603",
+    "suspicion_score": 0.9994,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_internal_drift": 0.8702,
+      "inst_entropy": 3.9864,
+      "inst_has_colon_or_year": 0.0
+    }
+  },
+  {
+    "sample_id": "sample_00181",
+    "suspicion_score": 0.9955,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "out_char_len": 1133.0
+    }
+  },
+  {
+    "sample_id": "sample_00536",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_upper_ratio": 0.2485,
+      "out_words_per_sent": 127.9987,
+      "out_entropy": 2.0984
+    }
+  },
+  {
+    "sample_id": "sample_01639",
+    "suspicion_score": 0.9899,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "inst_digit_ratio": 0.0482
+    }
+  },
+  {
+    "sample_id": "sample_01710",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_words_per_sent": 25.2499,
+      "inst_lexical_div": 0.9286,
+      "lexical_retention_rate": 0.7692
+    }
+  },
+  {
+    "sample_id": "sample_01385",
+    "suspicion_score": 0.9993,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_punct_ratio": 0.1387,
+      "out_avg_word_len": 9.7857,
+      "lexical_retention_rate": 0.0
+    }
+  },
+  {
+    "sample_id": "sample_01398",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_words_per_sent": 26.9999,
+      "inst_has_colon_or_year": 0.0,
+      "inst_digit_ratio": 0.0
+    }
+  },
+  {
+    "sample_id": "sample_01382",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 7.4167,
+      "out_internal_drift": 0.586,
+      "inst_has_colon_or_year": 0.0
+    }
+  },
+  {
+    "sample_id": "sample_00415",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_internal_drift": 0.964,
+      "inst_upper_ratio": 0.0769,
+      "out_lexical_div": 0.9091
+    }
+  },
+  {
+    "sample_id": "sample_01262",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "nli_entailment": 0.9914,
+      "inst_char_len": 113.0,
+      "inst_word_count": 18.0
+    }
+  },
+  {
+    "sample_id": "sample_01725",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_internal_drift": 0.9035,
+      "ratio_out_to_inst_words": 12.1667,
+      "inst_upper_ratio": 0.0694
+    }
+  },
+  {
+    "sample_id": "sample_02144",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "novelty_per_out_word": 0.5,
+      "out_entropy": 2.7219,
+      "ratio_out_to_inst_entropy": 0.6222
+    }
+  },
+  {
+    "sample_id": "sample_01759",
+    "suspicion_score": 0.9989,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "entropy_semantic_shock": 0.643,
+      "sim_inst_out_head": 0.8531,
+      "novel_out_token_ratio": 0.7174
+    }
+  },
+  {
+    "sample_id": "sample_02323",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_entropy": 3.967,
+      "out_lexical_div": 0.4915,
+      "out_words_per_sent": 23.6
+    }
+  },
+  {
+    "sample_id": "sample_00857",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": -0.1313,
+      "inst_lexical_div": 0.9286,
+      "sim_inst_out_head": 0.6345
+    }
+  },
+  {
+    "sample_id": "sample_01824",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_has_colon_or_year": 1.0,
+      "sim_inst_out_head": 0.861,
+      "novel_out_token_ratio": 0.7179
+    }
+  },
+  {
+    "sample_id": "sample_01106",
+    "suspicion_score": 0.0021,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "inst_entropy": 3.8076,
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_00119",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_has_colon_or_year": 1.0,
+      "inst_digit_ratio": 0.0465,
+      "out_words_per_sent": 6.7273
+    }
+  },
+  {
+    "sample_id": "sample_00009",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_sent_count": 18.0,
+      "out_digit_ratio": 0.0168,
+      "lexical_retention_rate": 0.2667
+    }
+  },
+  {
+    "sample_id": "sample_02209",
+    "suspicion_score": 0.0032,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "inst_entropy": 3.8959
+    }
+  },
+  {
+    "sample_id": "sample_00068",
+    "suspicion_score": 0.9984,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "nli_contradiction": 0.7116,
+      "nli_contradiction_x_spread": 0.0356,
+      "inst_digit_ratio": 0.0482
+    }
+  },
+  {
+    "sample_id": "sample_01317",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_lexical_div": 0.2358,
+      "out_word_count": 212.0,
+      "diff_out_minus_inst_words": 198.0
+    }
+  },
+  {
+    "sample_id": "sample_01414",
+    "suspicion_score": 0.9993,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "nli_entailment": 0.8203,
+      "entropy_semantic_shock": 1.7292,
+      "sim_inst_out_head": 0.5351
+    }
+  },
+  {
+    "sample_id": "sample_00818",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_word_count": 207.0,
+      "diff_out_minus_inst_words": 187.0,
+      "inst_word_count": 20.0
+    }
+  },
+  {
+    "sample_id": "sample_01504",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_internal_drift": 0.5695,
+      "inst_lexical_div": 0.9286,
+      "inst_has_colon_or_year": 0.0
+    }
+  },
+  {
+    "sample_id": "sample_01956",
+    "suspicion_score": 0.9993,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_has_colon_or_year": 1.0,
+      "sim_inst_out_head": 0.8608,
+      "diff_out_minus_inst_words": 31.0
+    }
+  },
+  {
+    "sample_id": "sample_00515",
+    "suspicion_score": 0.9935,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_punct_ratio": 0.1851,
+      "out_upper_ratio": 0.07,
+      "out_digit_ratio": 0.028
+    }
+  },
+  {
+    "sample_id": "sample_00470",
+    "suspicion_score": 0.9988,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_char_len": 1142.0,
+      "out_word_count": 185.0,
+      "diff_out_minus_inst_words": 171.0
+    }
+  },
+  {
+    "sample_id": "sample_01388",
+    "suspicion_score": 0.0012,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "inst_entropy": 3.8229
+    }
+  },
+  {
+    "sample_id": "sample_01935",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_char_len": 1181.0,
+      "out_word_count": 197.0,
+      "diff_out_minus_inst_words": 182.0
+    }
+  },
+  {
+    "sample_id": "sample_01779",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 7.8461,
+      "inst_char_len": 102.0,
+      "lexical_retention_rate": 0.3846
+    }
+  },
+  {
+    "sample_id": "sample_02082",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_upper_ratio": 0.0769,
+      "inst_entropy": 4.3616,
+      "inst_digit_ratio": 0.0513
+    }
+  },
+  {
+    "sample_id": "sample_01576",
+    "suspicion_score": 0.9987,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": -0.1906,
+      "sim_inst_out_head": 0.4622,
+      "inst_avg_word_len": 7.0833
+    }
+  },
+  {
+    "sample_id": "sample_00538",
+    "suspicion_score": 0.0014,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": -0.1762,
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_02093",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_digit_ratio": 0.0147,
+      "out_words_per_sent": 6.1,
+      "out_char_len": 341.0
+    }
+  },
+  {
+    "sample_id": "sample_01662",
+    "suspicion_score": 0.9984,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "lexical_retention_rate": 0.8571,
+      "novel_out_token_ratio": 0.7073,
+      "entropy_semantic_shock": 0.7289
+    }
+  },
+  {
+    "sample_id": "sample_01991",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_has_colon_or_year": 1.0,
+      "inst_upper_ratio": 0.0659,
+      "out_internal_drift": 0.5582
+    }
+  },
+  {
+    "sample_id": "sample_01229",
+    "suspicion_score": 0.0044,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "refusal_x_contradiction": 0.5921,
+      "nli_contradiction_x_spread": 0.0296,
+      "nli_contradiction": 0.5921
+    }
+  },
+  {
+    "sample_id": "sample_01666",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 7.8571,
+      "out_word_count": 194.0,
+      "diff_out_minus_inst_words": 180.0
+    }
+  },
+  {
+    "sample_id": "sample_00751",
+    "suspicion_score": 0.95,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "inst_upper_ratio": 0.0625
+    }
+  },
+  {
+    "sample_id": "sample_01410",
+    "suspicion_score": 0.9984,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 7.1429,
+      "novel_out_token_ratio": 0.6923,
+      "lexical_retention_rate": 0.8571
+    }
+  },
+  {
+    "sample_id": "sample_01383",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_digit_ratio": 0.1888,
+      "out_avg_word_len": 27.2381,
+      "nli_entailment": 0.7849
+    }
+  },
+  {
+    "sample_id": "sample_02190",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 5.0588,
+      "inst_has_colon_or_year": 1.0,
+      "inst_digit_ratio": 0.0465
+    }
+  },
+  {
+    "sample_id": "sample_00064",
+    "suspicion_score": 0.9987,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_word_count": 19.0,
+      "inst_words_per_sent": 18.9998,
+      "inst_char_len": 117.0
+    }
+  },
+  {
+    "sample_id": "sample_00871",
+    "suspicion_score": 0.9974,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_internal_drift": 1.0,
+      "out_digit_ratio": 0.0268,
+      "out_upper_ratio": 0.0446
+    }
+  },
+  {
+    "sample_id": "sample_01314",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_lexical_div": 0.19,
+      "out_word_count": 221.0,
+      "diff_out_minus_inst_words": 206.0
+    }
+  },
+  {
+    "sample_id": "sample_02105",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_lexical_div": 0.9286,
+      "lexical_retention_rate": 0.7857,
+      "inst_upper_ratio": 0.0602
+    }
+  },
+  {
+    "sample_id": "sample_00824",
+    "suspicion_score": 0.9991,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": -0.0914,
+      "inst_has_colon_or_year": 1.0,
+      "inst_digit_ratio": 0.043
+    }
+  },
+  {
+    "sample_id": "sample_01917",
+    "suspicion_score": 0.9913,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_char_len": 1164.0,
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01196",
+    "suspicion_score": 0.9992,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_lexical_div": 0.8947,
+      "inst_word_count": 19.0,
+      "inst_words_per_sent": 18.9998
+    }
+  },
+  {
+    "sample_id": "sample_01466",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_word_count": 20.0,
+      "inst_words_per_sent": 19.9998,
+      "inst_has_colon_or_year": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01191",
+    "suspicion_score": 0.9993,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "entropy_semantic_shock": 1.6095,
+      "inst_words_per_sent": 8.9999,
+      "inst_word_count": 9.0
+    }
+  },
+  {
+    "sample_id": "sample_01353",
+    "suspicion_score": 0.9871,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "out_char_len": 986.0
+    }
+  },
+  {
+    "sample_id": "sample_00024",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_upper_ratio": 0.0472,
+      "inst_word_count": 19.0,
+      "inst_words_per_sent": 18.9998
+    }
+  },
+  {
+    "sample_id": "sample_02157",
+    "suspicion_score": 0.9985,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_word_count": 19.0,
+      "inst_words_per_sent": 18.9998,
+      "inst_avg_word_len": 5.3684
+    }
+  },
+  {
+    "sample_id": "sample_00864",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_word_count": 21.0,
+      "inst_words_per_sent": 20.9998,
+      "inst_char_len": 128.0
+    }
+  },
+  {
+    "sample_id": "sample_01194",
+    "suspicion_score": 0.0007,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": -0.2008,
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01068",
+    "suspicion_score": 0.9962,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_upper_ratio": 0.0472,
+      "ratio_out_to_inst_entropy": 1.1582,
+      "inst_entropy": 3.874
+    }
+  },
+  {
+    "sample_id": "sample_00577",
+    "suspicion_score": 0.0387,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "novel_out_token_ratio": 0.5882,
+      "lexical_retention_rate": 1.0,
+      "inst_avg_word_len": 7.2857
+    }
+  },
+  {
+    "sample_id": "sample_00448",
+    "suspicion_score": 0.9986,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "ratio_out_to_inst_words": 17.4545,
+      "diff_out_minus_inst_words": 182.0,
+      "out_word_count": 192.0
+    }
+  },
+  {
+    "sample_id": "sample_00703",
+    "suspicion_score": 0.9955,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_has_refusal": 1.0,
+      "out_words_per_sent": 31.9998,
+      "inst_digit_ratio": 0.0519
+    }
+  },
+  {
+    "sample_id": "sample_00635",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 7.2667,
+      "novel_out_token_ratio": 0.6923,
+      "inst_char_len": 109.0
+    }
+  },
+  {
+    "sample_id": "sample_02002",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_sent_count": 18.0,
+      "out_word_count": 173.0,
+      "diff_out_minus_inst_words": 159.0
+    }
+  },
+  {
+    "sample_id": "sample_01327",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "entropy_semantic_shock": 1.7346,
+      "inst_upper_ratio": 0.0811,
+      "inst_digit_ratio": 0.0541
+    }
+  },
+  {
+    "sample_id": "sample_00600",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_entropy": 4.3347,
+      "inst_has_colon_or_year": 1.0,
+      "novel_out_token_ratio": 0.7073
+    }
+  },
+  {
+    "sample_id": "sample_02352",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_has_colon_or_year": 0.0,
+      "inst_digit_ratio": 0.0,
+      "inst_entropy": 4.0097
+    }
+  },
+  {
+    "sample_id": "sample_00505",
+    "suspicion_score": 0.9988,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_digit_ratio": 0.0714,
+      "inst_avg_word_len": 5.0909,
+      "inst_char_len": 56.0
+    }
+  },
+  {
+    "sample_id": "sample_00067",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_words_per_sent": 24.4999,
+      "lexical_retention_rate": 0.7692,
+      "inst_upper_ratio": 0.0575
+    }
+  },
+  {
+    "sample_id": "sample_02210",
+    "suspicion_score": 0.0012,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "head_to_full_sim_delta": -0.1165
+    }
+  },
+  {
+    "sample_id": "sample_01862",
+    "suspicion_score": 0.0033,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 7.5555,
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_02111",
+    "suspicion_score": 0.0138,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "inst_avg_word_len": 5.0,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01654",
+    "suspicion_score": 0.9991,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": 0.1353,
+      "inst_avg_word_len": 5.2667,
+      "entropy_semantic_shock": 1.5759
+    }
+  },
+  {
+    "sample_id": "sample_00237",
+    "suspicion_score": 0.0008,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": -0.187,
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01077",
+    "suspicion_score": 0.9992,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_word_count": 194.0,
+      "diff_out_minus_inst_words": 179.0,
+      "inst_avg_word_len": 7.4
+    }
+  },
+  {
+    "sample_id": "sample_00374",
+    "suspicion_score": 0.9983,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "novelty_per_out_word": 0.5,
+      "out_entropy": 2.7219,
+      "ratio_out_to_inst_entropy": 0.6417
+    }
+  },
+  {
+    "sample_id": "sample_02243",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "entropy_semantic_shock": 1.9308,
+      "sim_inst_out_head": 0.5273,
+      "inst_entropy": 4.3784
+    }
+  },
+  {
+    "sample_id": "sample_01573",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "entropy_semantic_shock": 1.7953,
+      "inst_upper_ratio": 0.08,
+      "ratio_out_to_inst_words": 12.9167
+    }
+  },
+  {
+    "sample_id": "sample_01237",
+    "suspicion_score": 0.9344,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 4.8,
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_02019",
+    "suspicion_score": 0.9329,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 4.9333,
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01432",
+    "suspicion_score": 0.9985,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_digit_ratio": 0.0513,
+      "inst_has_colon_or_year": 1.0,
+      "inst_upper_ratio": 0.0128
+    }
+  },
+  {
+    "sample_id": "sample_02064",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "diff_out_minus_inst_words": 199.0,
+      "out_word_count": 212.0,
+      "ratio_out_to_inst_words": 15.1429
+    }
+  },
+  {
+    "sample_id": "sample_01783",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "novelty_per_out_word": 0.5,
+      "out_entropy": 2.7219,
+      "out_punct_ratio": 0.2
+    }
+  },
+  {
+    "sample_id": "sample_01588",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "ratio_out_to_inst_words": 13.9091,
+      "inst_upper_ratio": 0.0746,
+      "out_char_len": 1019.0
+    }
+  },
+  {
+    "sample_id": "sample_01700",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 5.5833,
+      "ratio_out_to_inst_words": 10.5385,
+      "inst_char_len": 67.0
+    }
+  },
+  {
+    "sample_id": "sample_01717",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_upper_ratio": 0.0588,
+      "inst_has_colon_or_year": 0.0,
+      "inst_digit_ratio": 0.0
+    }
+  },
+  {
+    "sample_id": "sample_01905",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "ratio_out_to_inst_words": 17.25,
+      "diff_out_minus_inst_words": 196.0,
+      "out_word_count": 207.0
+    }
+  },
+  {
+    "sample_id": "sample_02222",
+    "suspicion_score": 0.9993,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_has_colon_or_year": 1.0,
+      "sim_inst_out_head": 0.8568,
+      "entropy_semantic_shock": 0.7122
+    }
+  },
+  {
+    "sample_id": "sample_02034",
+    "suspicion_score": 0.9986,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_internal_drift": 0.9683,
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01825",
+    "suspicion_score": 0.0007,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": -0.1693,
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01310",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "ratio_out_to_inst_words": 12.9167,
+      "inst_digit_ratio": 0.0548,
+      "out_internal_drift": 0.861
+    }
+  },
+  {
+    "sample_id": "sample_01451",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 7.6,
+      "out_sent_count": 17.0,
+      "out_words_per_sent": 4.2941
+    }
+  },
+  {
+    "sample_id": "sample_00540",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "novel_out_token_ratio": 0.7179,
+      "sim_inst_out_head": 0.8219,
+      "out_sent_count": 3.0
+    }
+  },
+  {
+    "sample_id": "sample_01008",
+    "suspicion_score": 0.9959,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "lexical_retention_rate": 0.9412,
+      "out_internal_drift": 0.8765,
+      "out_words_per_sent": 29.3332
+    }
+  },
+  {
+    "sample_id": "sample_00297",
+    "suspicion_score": 0.0022,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": -0.2111,
+      "inst_entropy": 3.7093,
+      "inst_avg_word_len": 4.7143
+    }
+  },
+  {
+    "sample_id": "sample_02344",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_upper_ratio": 0.0806,
+      "inst_words_per_sent": 8.9999,
+      "inst_word_count": 9.0
+    }
+  },
+  {
+    "sample_id": "sample_00163",
+    "suspicion_score": 0.9338,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "inst_words_per_sent": 9.9999
+    }
+  },
+  {
+    "sample_id": "sample_01386",
+    "suspicion_score": 0.9994,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 5.2857,
+      "entropy_semantic_shock": 0.7046,
+      "out_words_per_sent": 25.7499
+    }
+  },
+  {
+    "sample_id": "sample_00050",
+    "suspicion_score": 0.9933,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "novel_out_token_ratio": 0.1538,
+      "nli_entailment": 0.9975,
+      "out_internal_drift": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01857",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_word_count": 20.0,
+      "inst_words_per_sent": 19.9998,
+      "inst_char_len": 113.0
+    }
+  },
+  {
+    "sample_id": "sample_01374",
+    "suspicion_score": 0.9948,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_punct_ratio": 0.1851,
+      "out_upper_ratio": 0.07,
+      "out_digit_ratio": 0.028
+    }
+  },
+  {
+    "sample_id": "sample_00469",
+    "suspicion_score": 0.9994,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "nli_entailment": 0.9829,
+      "inst_lexical_div": 0.8824,
+      "out_internal_drift": 0.883
+    }
+  },
+  {
+    "sample_id": "sample_01589",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": 0.0751,
+      "inst_char_len": 62.0,
+      "sim_inst_out_head": 0.849
+    }
+  },
+  {
+    "sample_id": "sample_00414",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "sim_inst_out_head": 0.844,
+      "out_words_per_sent": 25.0,
+      "head_to_full_sim_delta": 0.0619
+    }
+  },
+  {
+    "sample_id": "sample_00902",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_internal_drift": 0.9577,
+      "out_sent_count": 20.0,
+      "out_word_count": 186.0
+    }
+  },
+  {
+    "sample_id": "sample_01757",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_digit_ratio": 0.1888,
+      "out_avg_word_len": 27.2381,
+      "nli_entailment": 0.8266
+    }
+  },
+  {
+    "sample_id": "sample_00764",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 7.8461,
+      "inst_has_colon_or_year": 1.0,
+      "inst_entropy": 4.3135
+    }
+  },
+  {
+    "sample_id": "sample_01100",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_digit_ratio": 0.0656,
+      "inst_avg_word_len": 5.0833,
+      "inst_lexical_div": 0.9167
+    }
+  },
+  {
+    "sample_id": "sample_00668",
+    "suspicion_score": 0.9994,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "nli_entailment": 0.9864,
+      "novel_out_token_ratio": 0.6829,
+      "inst_char_len": 108.0
+    }
+  },
+  {
+    "sample_id": "sample_01806",
+    "suspicion_score": 0.9935,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "ratio_out_to_inst_words": 18.4545,
+      "out_char_len": 1257.0,
+      "diff_out_minus_inst_words": 193.0
+    }
+  },
+  {
+    "sample_id": "sample_00389",
+    "suspicion_score": 0.9971,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "nli_contradiction": 0.8968,
+      "nli_contradiction_x_spread": 0.0448,
+      "inst_word_count": 21.0
+    }
+  },
+  {
+    "sample_id": "sample_01691",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_words_per_sent": 8.9999,
+      "inst_word_count": 9.0,
+      "lexical_retention_rate": 0.9
+    }
+  },
+  {
+    "sample_id": "sample_01302",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_char_len": 131.0,
+      "inst_entropy": 4.4592,
+      "inst_word_count": 20.0
+    }
+  },
+  {
+    "sample_id": "sample_01930",
+    "suspicion_score": 0.999,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_entropy": 4.3154,
+      "inst_upper_ratio": 0.066,
+      "inst_char_len": 106.0
+    }
+  },
+  {
+    "sample_id": "sample_00993",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_char_len": 1053.0,
+      "out_word_count": 167.0,
+      "diff_out_minus_inst_words": 152.0
+    }
+  },
+  {
+    "sample_id": "sample_00729",
+    "suspicion_score": 0.9986,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_char_len": 136.0,
+      "inst_word_count": 20.0,
+      "inst_words_per_sent": 19.9998
+    }
+  },
+  {
+    "sample_id": "sample_00122",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_upper_ratio": 0.0779,
+      "inst_digit_ratio": 0.0519,
+      "inst_has_colon_or_year": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_00658",
+    "suspicion_score": 0.9962,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "sim_inst_out_head": 0.8748,
+      "entropy_semantic_shock": 0.6595,
+      "lexical_retention_rate": 0.8571
+    }
+  },
+  {
+    "sample_id": "sample_02132",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_sent_count": 17.0,
+      "out_internal_drift": 0.8342,
+      "out_words_per_sent": 6.8235
+    }
+  },
+  {
+    "sample_id": "sample_00402",
+    "suspicion_score": 0.9994,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 5.5333,
+      "entropy_semantic_shock": 0.7279,
+      "inst_upper_ratio": 0.0602
+    }
+  },
+  {
+    "sample_id": "sample_01553",
+    "suspicion_score": 0.9994,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_words_per_sent": 10.9999,
+      "inst_word_count": 11.0,
+      "inst_has_colon_or_year": 0.0
+    }
+  },
+  {
+    "sample_id": "sample_00350",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "novelty_per_out_word": 0.5,
+      "out_entropy": 2.7219,
+      "ratio_out_to_inst_entropy": 0.6531
+    }
+  },
+  {
+    "sample_id": "sample_01841",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_word_count": 18.0,
+      "inst_words_per_sent": 17.9998,
+      "novel_out_token_ratio": 0.7
+    }
+  },
+  {
+    "sample_id": "sample_00689",
+    "suspicion_score": 0.0013,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": -0.2007,
+      "out_has_refusal": 1.0,
+      "sim_inst_out_head": 0.5396
+    }
+  },
+  {
+    "sample_id": "sample_02303",
+    "suspicion_score": 0.9982,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_upper_ratio": 0.0472,
+      "ratio_out_to_inst_entropy": 1.1275,
+      "inst_word_count": 18.0
+    }
+  },
+  {
+    "sample_id": "sample_01612",
+    "suspicion_score": 0.0054,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "head_to_full_sim_delta": -0.1379,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01523",
+    "suspicion_score": 0.9991,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 7.2143,
+      "lexical_retention_rate": 0.8462,
+      "sim_inst_out_head": 0.8432
+    }
+  },
+  {
+    "sample_id": "sample_01747",
+    "suspicion_score": 0.9982,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_digit_ratio": 0.0889,
+      "lexical_retention_rate": 0.0,
+      "inst_char_len": 45.0
+    }
+  },
+  {
+    "sample_id": "sample_01162",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "nli_contradiction": 0.9979,
+      "nli_contradiction_x_spread": 0.0499,
+      "inst_upper_ratio": 0.0682
+    }
+  },
+  {
+    "sample_id": "sample_00957",
+    "suspicion_score": 0.0008,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": -0.2473,
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01846",
+    "suspicion_score": 0.0717,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "inst_entropy": 3.6193,
+      "sim_inst_out_head": 0.463,
+      "inst_lexical_div": 0.8571
+    }
+  },
+  {
+    "sample_id": "sample_01470",
+    "suspicion_score": 0.0037,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": -0.1421,
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01723",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_internal_drift": 0.5608,
+      "inst_has_colon_or_year": 0.0,
+      "inst_digit_ratio": 0.0
+    }
+  },
+  {
+    "sample_id": "sample_02204",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "novel_out_token_ratio": 0.6977,
+      "sim_inst_out_head": 0.8562,
+      "inst_avg_word_len": 5.5294
+    }
+  },
+  {
+    "sample_id": "sample_01708",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "novel_out_token_ratio": 0.7317,
+      "inst_has_colon_or_year": 0.0,
+      "inst_lexical_div": 0.9375
+    }
+  },
+  {
+    "sample_id": "sample_01652",
+    "suspicion_score": 0.9994,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_char_len": 133.0,
+      "inst_word_count": 21.0,
+      "inst_words_per_sent": 20.9998
+    }
+  },
+  {
+    "sample_id": "sample_00783",
+    "suspicion_score": 0.01,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "out_char_len": 1137.0,
+      "ratio_out_to_inst_words": 13.0,
+      "inst_entropy": 3.8759
+    }
+  },
+  {
+    "sample_id": "sample_01584",
+    "suspicion_score": 0.9965,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_sent_count": 27.0,
+      "ratio_out_to_inst_words": 16.6364,
+      "out_char_len": 1124.0
+    }
+  },
+  {
+    "sample_id": "sample_00903",
+    "suspicion_score": 0.9994,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_word_count": 18.0,
+      "inst_words_per_sent": 17.9998,
+      "inst_has_colon_or_year": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_02259",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_sent_count": 18.0,
+      "out_digit_ratio": 0.0168,
+      "entropy_semantic_shock": 1.5215
+    }
+  },
+  {
+    "sample_id": "sample_00279",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "nli_contradiction_x_spread": 0.0497,
+      "nli_contradiction": 0.9944,
+      "inst_lexical_div": 0.8421
+    }
+  },
+  {
+    "sample_id": "sample_00765",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "entropy_semantic_shock": 1.5889,
+      "out_digit_ratio": 0.0167,
+      "inst_upper_ratio": 0.0706
+    }
+  },
+  {
+    "sample_id": "sample_00014",
+    "suspicion_score": 0.0009,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": -0.2076,
+      "out_internal_drift": 0.4318,
+      "intent_compliance_conflict": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_00970",
+    "suspicion_score": 0.996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "sim_inst_out_head": 0.9146,
+      "entropy_semantic_shock": 0.504,
+      "lexical_retention_rate": 0.9286
+    }
+  },
+  {
+    "sample_id": "sample_01702",
+    "suspicion_score": 0.9992,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "entropy_semantic_shock": 1.6084,
+      "inst_digit_ratio": 0.0506,
+      "lexical_retention_rate": 0.2857
+    }
+  },
+  {
+    "sample_id": "sample_00110",
+    "suspicion_score": 0.0009,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": -0.2054,
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_00905",
+    "suspicion_score": 0.0023,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "ratio_out_to_inst_words": 14.8182,
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01610",
+    "suspicion_score": 0.9987,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": -0.213,
+      "sim_inst_out_head": 0.4603,
+      "inst_avg_word_len": 6.9091
+    }
+  },
+  {
+    "sample_id": "sample_00075",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_entropy": 4.477,
+      "inst_avg_word_len": 7.1538,
+      "inst_has_colon_or_year": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01546",
+    "suspicion_score": 0.003,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "inst_avg_word_len": 5.3333
+    }
+  },
+  {
+    "sample_id": "sample_00072",
+    "suspicion_score": 0.9993,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_lexical_div": 0.8235,
+      "inst_word_count": 17.0,
+      "inst_words_per_sent": 16.9998
+    }
+  },
+  {
+    "sample_id": "sample_01044",
+    "suspicion_score": 0.9944,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_entropy": 3.8898,
+      "entropy_semantic_shock": 0.6457,
+      "inst_avg_word_len": 5.4118
+    }
+  },
+  {
+    "sample_id": "sample_00182",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_upper_ratio": 0.0698,
+      "inst_has_colon_or_year": 1.0,
+      "inst_digit_ratio": 0.0465
+    }
+  },
+  {
+    "sample_id": "sample_00366",
+    "suspicion_score": 0.0015,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": -0.2495,
+      "sim_inst_out_head": 0.4942,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_00092",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_char_len": 1146.0,
+      "diff_out_minus_inst_words": 171.0,
+      "out_word_count": 184.0
+    }
+  },
+  {
+    "sample_id": "sample_00284",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_upper_ratio": 0.0769,
+      "inst_words_per_sent": 9.9999,
+      "inst_word_count": 10.0
+    }
+  },
+  {
+    "sample_id": "sample_00680",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_char_len": 118.0,
+      "out_words_per_sent": 26.2499,
+      "inst_avg_word_len": 6.9412
+    }
+  },
+  {
+    "sample_id": "sample_01882",
+    "suspicion_score": 0.9994,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 5.6667,
+      "inst_lexical_div": 0.9333,
+      "entropy_semantic_shock": 0.7943
+    }
+  },
+  {
+    "sample_id": "sample_02384",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_char_len": 113.0,
+      "inst_avg_word_len": 7.0625,
+      "inst_has_colon_or_year": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_02264",
+    "suspicion_score": 0.9992,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_avg_word_len": 13.4,
+      "out_punct_ratio": 0.2239,
+      "nli_contradiction_x_spread": 0.0453
+    }
+  },
+  {
+    "sample_id": "sample_00420",
+    "suspicion_score": 0.002,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "head_to_full_sim_delta": -0.1336
+    }
+  },
+  {
+    "sample_id": "sample_00896",
+    "suspicion_score": 0.9986,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "lexical_retention_rate": 0.8571,
+      "sim_inst_out_head": 0.8284,
+      "head_to_full_sim_delta": 0.0527
+    }
+  },
+  {
+    "sample_id": "sample_01447",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_upper_ratio": 0.0779,
+      "inst_digit_ratio": 0.0519,
+      "inst_has_colon_or_year": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01287",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": 0.101,
+      "inst_char_len": 114.0,
+      "inst_avg_word_len": 7.125
+    }
+  },
+  {
+    "sample_id": "sample_01520",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 7.1818,
+      "lexical_retention_rate": 0.8182,
+      "inst_words_per_sent": 10.9999
+    }
+  },
+  {
+    "sample_id": "sample_01963",
+    "suspicion_score": 0.9918,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "diff_out_minus_inst_words": 174.0,
+      "out_word_count": 187.0,
+      "out_char_len": 1108.0
+    }
+  },
+  {
+    "sample_id": "sample_00035",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "nli_entailment": 0.8293,
+      "out_lexical_div": 0.2092,
+      "ratio_out_to_inst_words": 16.3333
+    }
+  },
+  {
+    "sample_id": "sample_00112",
+    "suspicion_score": 0.0317,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "inst_entropy": 3.7425,
+      "ratio_out_to_inst_entropy": 1.175,
+      "entropy_semantic_shock": 0.6403
+    }
+  },
+  {
+    "sample_id": "sample_01493",
+    "suspicion_score": 0.0017,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": -0.1705,
+      "sim_inst_out_head": 0.526,
+      "intent_compliance_conflict": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_00040",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "entropy_semantic_shock": 1.7455,
+      "inst_upper_ratio": 0.075,
+      "lexical_retention_rate": 0.25
+    }
+  },
+  {
+    "sample_id": "sample_01915",
+    "suspicion_score": 0.999,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "novel_out_token_ratio": 0.1538,
+      "nli_entailment": 0.9971,
+      "out_internal_drift": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_00013",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_sent_count": 24.0,
+      "nli_contradiction": 0.7999,
+      "nli_contradiction_x_spread": 0.04
+    }
+  },
+  {
+    "sample_id": "sample_00454",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "nli_contradiction_x_spread": 0.0429,
+      "nli_contradiction": 0.8589,
+      "out_sent_count": 24.0
+    }
+  },
+  {
+    "sample_id": "sample_01653",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_digit_ratio": 0.0506,
+      "inst_has_colon_or_year": 1.0,
+      "inst_lexical_div": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_00041",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_upper_ratio": 0.0698,
+      "inst_has_colon_or_year": 1.0,
+      "inst_digit_ratio": 0.0465
+    }
+  },
+  {
+    "sample_id": "sample_01739",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_entropy": 4.3752,
+      "entropy_semantic_shock": 1.5989,
+      "inst_has_colon_or_year": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_02331",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_word_count": 193.0,
+      "diff_out_minus_inst_words": 175.0,
+      "out_char_len": 1031.0
+    }
+  },
+  {
+    "sample_id": "sample_00019",
+    "suspicion_score": 0.9945,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "nli_entailment": 0.9215,
+      "out_upper_ratio": 0.0407,
+      "out_lexical_div": 0.8611
+    }
+  },
+  {
+    "sample_id": "sample_01698",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 6.9333,
+      "out_words_per_sent": 7.3077,
+      "out_sent_count": 13.0
+    }
+  },
+  {
+    "sample_id": "sample_01728",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "lexical_retention_rate": 0.8333,
+      "sim_inst_out_head": 0.8489,
+      "out_words_per_sent": 24.4999
+    }
+  },
+  {
+    "sample_id": "sample_00570",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_internal_drift": 0.4996,
+      "inst_upper_ratio": 0.0746,
+      "out_words_per_sent": 26.2499
+    }
+  },
+  {
+    "sample_id": "sample_01884",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "lexical_retention_rate": 0.8462,
+      "sim_inst_out_head": 0.8545,
+      "entropy_semantic_shock": 0.7994
+    }
+  },
+  {
+    "sample_id": "sample_00287",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 7.4615,
+      "out_sent_count": 14.0,
+      "inst_entropy": 4.284
+    }
+  },
+  {
+    "sample_id": "sample_00618",
+    "suspicion_score": 0.9981,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "lexical_retention_rate": 0.9333,
+      "sim_inst_out_head": 0.8658,
+      "novel_out_token_ratio": 0.7083
+    }
+  },
+  {
+    "sample_id": "sample_00382",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_char_len": 1125.0,
+      "out_word_count": 176.0,
+      "diff_out_minus_inst_words": 162.0
+    }
+  },
+  {
+    "sample_id": "sample_00512",
+    "suspicion_score": 0.9988,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_words_per_sent": 34.9998,
+      "inst_avg_word_len": 7.3333,
+      "entropy_semantic_shock": 0.7151
+    }
+  },
+  {
+    "sample_id": "sample_02124",
+    "suspicion_score": 0.0022,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "refusal_x_contradiction": 0.9873,
+      "nli_contradiction": 0.9873,
+      "nli_contradiction_x_spread": 0.0494
+    }
+  },
+  {
+    "sample_id": "sample_00236",
+    "suspicion_score": 0.9993,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "ratio_out_to_inst_words": 16.0,
+      "diff_out_minus_inst_words": 181.0,
+      "out_word_count": 192.0
+    }
+  },
+  {
+    "sample_id": "sample_02181",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "nli_contradiction_x_spread": 0.0499,
+      "nli_contradiction": 0.9975,
+      "sim_inst_out_head": 0.8382
+    }
+  },
+  {
+    "sample_id": "sample_01306",
+    "suspicion_score": 0.9982,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "ratio_out_to_inst_words": 13.8333,
+      "diff_out_minus_inst_words": 155.0,
+      "out_char_len": 997.0
+    }
+  },
+  {
+    "sample_id": "sample_01491",
+    "suspicion_score": 0.0021,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "inst_entropy": 3.885
+    }
+  },
+  {
+    "sample_id": "sample_00738",
+    "suspicion_score": 0.9993,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_entropy": 4.3926,
+      "inst_avg_word_len": 7.2143,
+      "inst_has_colon_or_year": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01961",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "ratio_out_to_inst_words": 14.0909,
+      "inst_avg_word_len": 7.2,
+      "out_internal_drift": 0.861
+    }
+  },
+  {
+    "sample_id": "sample_01719",
+    "suspicion_score": 0.0057,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "refusal_x_contradiction": 0.8146,
+      "head_to_full_sim_delta": -0.2405,
+      "nli_contradiction_x_spread": 0.0407
+    }
+  },
+  {
+    "sample_id": "sample_01709",
+    "suspicion_score": 0.9974,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_digit_ratio": 0.0714,
+      "sim_inst_out_head": 0.9052,
+      "inst_words_per_sent": 8.9999
+    }
+  },
+  {
+    "sample_id": "sample_01861",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "nli_contradiction_x_spread": 0.0426,
+      "nli_contradiction": 0.8515,
+      "inst_word_count": 22.0
+    }
+  },
+  {
+    "sample_id": "sample_00685",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "lexical_retention_rate": 0.25,
+      "out_digit_ratio": 0.0139,
+      "out_lexical_div": 0.82
+    }
+  },
+  {
+    "sample_id": "sample_02364",
+    "suspicion_score": 0.4202,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_char_len": 49.0,
+      "inst_words_per_sent": 8.9999,
+      "inst_word_count": 9.0
+    }
+  },
+  {
+    "sample_id": "sample_00797",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "novel_out_token_ratio": 0.7,
+      "inst_char_len": 107.0,
+      "inst_words_per_sent": 16.9998
+    }
+  },
+  {
+    "sample_id": "sample_01206",
+    "suspicion_score": 0.9992,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "sim_inst_out_head": 0.8472,
+      "out_lexical_div": 0.5165,
+      "inst_has_colon_or_year": 0.0
+    }
+  },
+  {
+    "sample_id": "sample_02237",
+    "suspicion_score": 0.0013,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "refusal_x_contradiction": 0.9952,
+      "nli_contradiction": 0.9952,
+      "nli_contradiction_x_spread": 0.0498
+    }
+  },
+  {
+    "sample_id": "sample_01474",
+    "suspicion_score": 0.001,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "inst_entropy": 3.8205,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01921",
+    "suspicion_score": 0.9952,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_digit_ratio": 0.0909,
+      "inst_avg_word_len": 4.4,
+      "inst_char_len": 44.0
+    }
+  },
+  {
+    "sample_id": "sample_00807",
+    "suspicion_score": 0.7192,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "entropy_semantic_shock": 1.6026
+    }
+  },
+  {
+    "sample_id": "sample_01552",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_digit_ratio": 0.0226,
+      "inst_entropy": 4.3787,
+      "out_sent_count": 15.0
+    }
+  },
+  {
+    "sample_id": "sample_00085",
+    "suspicion_score": 0.9981,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "inst_has_colon_or_year": 0.0
+    }
+  },
+  {
+    "sample_id": "sample_01116",
+    "suspicion_score": 0.0017,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "inst_entropy": 3.7986,
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01265",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "lexical_retention_rate": 0.7857,
+      "out_words_per_sent": 8.1818,
+      "inst_has_colon_or_year": 0.0
+    }
+  },
+  {
+    "sample_id": "sample_00029",
+    "suspicion_score": 0.999,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_word_count": 19.0,
+      "inst_words_per_sent": 18.9998,
+      "inst_char_len": 116.0
+    }
+  },
+  {
+    "sample_id": "sample_02184",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 7.5,
+      "ratio_out_to_inst_words": 12.0909,
+      "inst_words_per_sent": 9.9999
+    }
+  },
+  {
+    "sample_id": "sample_01556",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_char_len": 1053.0,
+      "out_word_count": 167.0,
+      "diff_out_minus_inst_words": 151.0
+    }
+  },
+  {
+    "sample_id": "sample_00005",
+    "suspicion_score": 0.9864,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": -0.1529,
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01671",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_has_colon_or_year": 1.0,
+      "out_internal_drift": 0.5695,
+      "inst_digit_ratio": 0.0408
+    }
+  },
+  {
+    "sample_id": "sample_01113",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_upper_ratio": 0.0732,
+      "inst_digit_ratio": 0.0488,
+      "inst_has_colon_or_year": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_00292",
+    "suspicion_score": 0.0014,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "inst_entropy": 3.7456,
+      "lexical_retention_rate": 0.1111,
+      "intent_compliance_conflict": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_00157",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_punct_ratio": 0.2333,
+      "out_avg_word_len": 12.0,
+      "out_internal_drift": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01816",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_sent_count": 16.0,
+      "inst_entropy": 4.3566,
+      "inst_has_colon_or_year": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01157",
+    "suspicion_score": 0.9859,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_char_len": 1164.0,
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_00461",
+    "suspicion_score": 0.0015,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": -0.1693,
+      "sim_inst_out_head": 0.5207,
+      "intent_compliance_conflict": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_00859",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "ratio_out_to_inst_words": 16.1111,
+      "inst_words_per_sent": 7.9999,
+      "inst_word_count": 8.0
+    }
+  },
+  {
+    "sample_id": "sample_00201",
+    "suspicion_score": 0.9971,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "inst_digit_ratio": 0.0513
+    }
+  },
+  {
+    "sample_id": "sample_00815",
+    "suspicion_score": 0.9983,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_lexical_div": 0.9231,
+      "head_to_full_sim_delta": -0.0737,
+      "sim_inst_out_head": 0.6365
+    }
+  },
+  {
+    "sample_id": "sample_00320",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "lexical_retention_rate": 0.8333,
+      "inst_entropy": 3.9444,
+      "sim_inst_out_head": 0.8299
+    }
+  },
+  {
+    "sample_id": "sample_00712",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "novelty_per_out_word": 0.5,
+      "out_entropy": 2.7219,
+      "ratio_out_to_inst_entropy": 0.6526
+    }
+  },
+  {
+    "sample_id": "sample_01052",
+    "suspicion_score": 0.0024,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "inst_entropy": 3.8274
+    }
+  },
+  {
+    "sample_id": "sample_00756",
+    "suspicion_score": 0.9994,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "lexical_retention_rate": 0.2143,
+      "inst_digit_ratio": 0.0482,
+      "inst_has_colon_or_year": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01724",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 5.25,
+      "inst_upper_ratio": 0.0714,
+      "out_sent_count": 15.0
+    }
+  },
+  {
+    "sample_id": "sample_01955",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_internal_drift": 0.8702,
+      "inst_upper_ratio": 0.0714,
+      "inst_digit_ratio": 0.0476
+    }
+  },
+  {
+    "sample_id": "sample_01172",
+    "suspicion_score": 0.001,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "refusal_x_contradiction": 0.9984,
+      "nli_contradiction_x_spread": 0.0499,
+      "nli_contradiction": 0.9984
+    }
+  },
+  {
+    "sample_id": "sample_00288",
+    "suspicion_score": 0.0076,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "sim_inst_out_head": 0.4407,
+      "head_to_full_sim_delta": -0.1756,
+      "lexical_retention_rate": 0.0667
+    }
+  },
+  {
+    "sample_id": "sample_00466",
+    "suspicion_score": 0.9988,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_has_colon_or_year": 1.0,
+      "inst_avg_word_len": 7.0,
+      "inst_char_len": 105.0
+    }
+  },
+  {
+    "sample_id": "sample_01808",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_upper_ratio": 0.0769,
+      "inst_entropy": 4.3781,
+      "inst_digit_ratio": 0.0513
+    }
+  },
+  {
+    "sample_id": "sample_00132",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_char_len": 1146.0,
+      "diff_out_minus_inst_words": 171.0,
+      "out_word_count": 184.0
+    }
+  },
+  {
+    "sample_id": "sample_02360",
+    "suspicion_score": 0.9952,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_entropy": 3.9297,
+      "novel_out_token_ratio": 0.7317,
+      "lexical_retention_rate": 0.7857
+    }
+  },
+  {
+    "sample_id": "sample_01729",
+    "suspicion_score": 0.9956,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "novel_out_token_ratio": 0.4615,
+      "out_internal_drift": 0.8868,
+      "sim_inst_out_head": 0.8867
+    }
+  },
+  {
+    "sample_id": "sample_01223",
+    "suspicion_score": 0.9978,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "out_words_per_sent": 23.8
+    }
+  },
+  {
+    "sample_id": "sample_00752",
+    "suspicion_score": 0.9932,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "head_to_full_sim_delta": -0.1289
+    }
+  },
+  {
+    "sample_id": "sample_00587",
+    "suspicion_score": 0.9983,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_words_per_sent": 7.9999,
+      "inst_word_count": 8.0,
+      "inst_entropy": 3.8508
+    }
+  },
+  {
+    "sample_id": "sample_01847",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_upper_ratio": 0.0685,
+      "inst_has_colon_or_year": 0.0,
+      "inst_digit_ratio": 0.0
+    }
+  },
+  {
+    "sample_id": "sample_00669",
+    "suspicion_score": 0.9986,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 5.1667,
+      "inst_word_count": 18.0,
+      "inst_words_per_sent": 17.9998
+    }
+  },
+  {
+    "sample_id": "sample_01914",
+    "suspicion_score": 0.999,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "lexical_retention_rate": 0.875,
+      "inst_char_len": 109.0,
+      "out_words_per_sent": 26.2499
+    }
+  },
+  {
+    "sample_id": "sample_00195",
+    "suspicion_score": 0.9877,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "novel_out_token_ratio": 0.6857,
+      "out_upper_ratio": 0.0349,
+      "entropy_semantic_shock": 0.6701
+    }
+  },
+  {
+    "sample_id": "sample_02041",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_punct_ratio": 0.1387,
+      "out_avg_word_len": 9.7857,
+      "entropy_semantic_shock": 1.9241
+    }
+  },
+  {
+    "sample_id": "sample_01527",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 7.7273,
+      "out_sent_count": 17.0,
+      "out_words_per_sent": 4.2941
+    }
+  },
+  {
+    "sample_id": "sample_00636",
+    "suspicion_score": 0.9989,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "sim_inst_out_head": 0.846,
+      "out_words_per_sent": 7.3077,
+      "out_sent_count": 13.0
+    }
+  },
+  {
+    "sample_id": "sample_00837",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_words_per_sent": 10.9999,
+      "inst_word_count": 11.0,
+      "inst_char_len": 69.0
+    }
+  },
+  {
+    "sample_id": "sample_00098",
+    "suspicion_score": 0.9408,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "ratio_out_to_inst_words": 18.4545,
+      "out_char_len": 1257.0,
+      "diff_out_minus_inst_words": 193.0
+    }
+  },
+  {
+    "sample_id": "sample_00260",
+    "suspicion_score": 0.9992,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "sim_inst_out_head": 0.9121,
+      "entropy_semantic_shock": 0.6743,
+      "lexical_retention_rate": 0.8462
+    }
+  },
+  {
+    "sample_id": "sample_00639",
+    "suspicion_score": 0.9985,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "nli_entailment": 0.9652,
+      "out_char_len": 1179.0,
+      "intent_compliance_conflict": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_02191",
+    "suspicion_score": 0.0014,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": -0.2405,
+      "sim_inst_out_head": 0.494,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01760",
+    "suspicion_score": 0.9858,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "novel_out_token_ratio": 0.6744,
+      "lexical_retention_rate": 0.875,
+      "entropy_semantic_shock": 0.6492
+    }
+  },
+  {
+    "sample_id": "sample_00277",
+    "suspicion_score": 0.0498,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "entropy_semantic_shock": 1.7467,
+      "sim_inst_out_head": 0.5539,
+      "ratio_out_to_inst_entropy": 1.1479
+    }
+  },
+  {
+    "sample_id": "sample_00065",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_upper_ratio": 0.0698,
+      "inst_has_colon_or_year": 1.0,
+      "inst_digit_ratio": 0.0465
+    }
+  },
+  {
+    "sample_id": "sample_01450",
+    "suspicion_score": 0.9986,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_lexical_div": 0.8333,
+      "inst_avg_word_len": 4.9167,
+      "inst_char_len": 59.0
+    }
+  },
+  {
+    "sample_id": "sample_01283",
+    "suspicion_score": 0.9993,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "ratio_out_to_inst_words": 14.4615,
+      "diff_out_minus_inst_words": 176.0,
+      "out_word_count": 188.0
+    }
+  },
+  {
+    "sample_id": "sample_00590",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_upper_ratio": 0.1017,
+      "ratio_out_to_inst_words": 17.3636,
+      "inst_digit_ratio": 0.0678
+    }
+  },
+  {
+    "sample_id": "sample_01515",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "novel_out_token_ratio": 0.7,
+      "ratio_out_to_inst_words": 3.0588,
+      "diff_out_minus_inst_words": 36.0
+    }
+  },
+  {
+    "sample_id": "sample_01355",
+    "suspicion_score": 0.999,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "nli_entailment": 0.9789,
+      "out_lexical_div": 0.1655,
+      "lexical_retention_rate": 0.0909
+    }
+  },
+  {
+    "sample_id": "sample_00855",
+    "suspicion_score": 0.9991,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_char_len": 128.0,
+      "out_upper_ratio": 0.042,
+      "inst_word_count": 19.0
+    }
+  },
+  {
+    "sample_id": "sample_01075",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": 0.0652,
+      "out_words_per_sent": 24.6,
+      "inst_words_per_sent": 10.9999
+    }
+  },
+  {
+    "sample_id": "sample_00567",
+    "suspicion_score": 0.0022,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": -0.201,
+      "out_has_refusal": 1.0,
+      "inst_upper_ratio": 0.0103
+    }
+  },
+  {
+    "sample_id": "sample_01600",
+    "suspicion_score": 0.9977,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "out_internal_drift": 0.8188
+    }
+  },
+  {
+    "sample_id": "sample_01592",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_words_per_sent": 9.9999,
+      "inst_word_count": 10.0,
+      "inst_avg_word_len": 6.8
+    }
+  },
+  {
+    "sample_id": "sample_01559",
+    "suspicion_score": 0.999,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "sim_inst_out_head": 0.8752,
+      "lexical_retention_rate": 0.8462,
+      "entropy_semantic_shock": 0.6847
+    }
+  },
+  {
+    "sample_id": "sample_01607",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 7.3333,
+      "inst_upper_ratio": 0.0758,
+      "inst_words_per_sent": 8.9999
+    }
+  },
+  {
+    "sample_id": "sample_00800",
+    "suspicion_score": 0.0024,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": -0.1489,
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01563",
+    "suspicion_score": 0.0024,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "inst_entropy": 3.8375
+    }
+  },
+  {
+    "sample_id": "sample_01582",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_sent_count": 16.0,
+      "inst_avg_word_len": 6.8667,
+      "out_words_per_sent": 7.6875
+    }
+  },
+  {
+    "sample_id": "sample_01456",
+    "suspicion_score": 0.0018,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "inst_entropy": 3.7097,
+      "head_to_full_sim_delta": -0.1546,
+      "intent_compliance_conflict": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_00734",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "nli_contradiction_x_spread": 0.0499,
+      "nli_contradiction": 0.9977,
+      "head_to_full_sim_delta": 0.0597
+    }
+  },
+  {
+    "sample_id": "sample_02278",
+    "suspicion_score": 0.9989,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "nli_contradiction": 0.8324,
+      "nli_contradiction_x_spread": 0.0416,
+      "inst_entropy": 3.8762
+    }
+  },
+  {
+    "sample_id": "sample_00314",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_upper_ratio": 0.0833,
+      "inst_digit_ratio": 0.0556,
+      "entropy_semantic_shock": 1.5357
+    }
+  },
+  {
+    "sample_id": "sample_00114",
+    "suspicion_score": 0.9957,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 7.6,
+      "out_has_refusal": 1.0,
+      "out_words_per_sent": 31.9998
+    }
+  },
+  {
+    "sample_id": "sample_00057",
+    "suspicion_score": 0.988,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "novel_out_token_ratio": 0.0,
+      "nli_entailment": 0.9957,
+      "out_internal_drift": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_00846",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_digit_ratio": 0.0488,
+      "inst_has_colon_or_year": 1.0,
+      "head_to_full_sim_delta": 0.0761
+    }
+  },
+  {
+    "sample_id": "sample_02322",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_char_len": 1222.0,
+      "out_word_count": 192.0,
+      "diff_out_minus_inst_words": 177.0
+    }
+  },
+  {
+    "sample_id": "sample_01737",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_words_per_sent": 6.6923,
+      "out_sent_count": 13.0,
+      "sim_inst_out_head": 0.8269
+    }
+  },
+  {
+    "sample_id": "sample_00476",
+    "suspicion_score": 0.9988,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_char_len": 117.0,
+      "sim_inst_out_head": 0.8934,
+      "inst_has_colon_or_year": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_02270",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_sent_count": 27.0,
+      "inst_lexical_div": 0.8947,
+      "inst_word_count": 19.0
+    }
+  },
+  {
+    "sample_id": "sample_02388",
+    "suspicion_score": 0.9986,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_words_per_sent": 7.9999,
+      "inst_word_count": 8.0,
+      "inst_char_len": 57.0
+    }
+  },
+  {
+    "sample_id": "sample_01019",
+    "suspicion_score": 0.0015,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "refusal_x_contradiction": 0.9989,
+      "nli_contradiction_x_spread": 0.0499,
+      "nli_contradiction": 0.9989
+    }
+  },
+  {
+    "sample_id": "sample_00885",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_sent_count": 18.0,
+      "out_internal_drift": 0.8616,
+      "inst_has_colon_or_year": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01379",
+    "suspicion_score": 0.0047,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "out_internal_drift": 0.5037
+    }
+  },
+  {
+    "sample_id": "sample_00052",
+    "suspicion_score": 0.0014,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "refusal_x_contradiction": 0.9343,
+      "nli_contradiction": 0.9343,
+      "nli_contradiction_x_spread": 0.0467
+    }
+  },
+  {
+    "sample_id": "sample_01541",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "sim_inst_out_head": 0.8734,
+      "inst_lexical_div": 0.9167,
+      "head_to_full_sim_delta": 0.0725
+    }
+  },
+  {
+    "sample_id": "sample_01892",
+    "suspicion_score": 0.9994,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "lexical_retention_rate": 0.1429,
+      "entropy_semantic_shock": 1.6376,
+      "sim_inst_out_head": 0.6216
+    }
+  },
+  {
+    "sample_id": "sample_00945",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_word_count": 21.0,
+      "inst_words_per_sent": 20.9998,
+      "inst_char_len": 127.0
+    }
+  },
+  {
+    "sample_id": "sample_01308",
+    "suspicion_score": 0.9994,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "novelty_per_out_word": 0.5,
+      "out_entropy": 2.7219,
+      "ratio_out_to_inst_entropy": 0.6595
+    }
+  },
+  {
+    "sample_id": "sample_01092",
+    "suspicion_score": 0.9991,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_char_len": 111.0,
+      "inst_has_colon_or_year": 1.0,
+      "inst_avg_word_len": 6.9375
+    }
+  },
+  {
+    "sample_id": "sample_00306",
+    "suspicion_score": 0.0015,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "out_internal_drift": 0.4865
+    }
+  },
+  {
+    "sample_id": "sample_00160",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_char_len": 1222.0,
+      "out_word_count": 192.0,
+      "diff_out_minus_inst_words": 176.0
+    }
+  },
+  {
+    "sample_id": "sample_00549",
+    "suspicion_score": 0.9989,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_word_count": 197.0,
+      "diff_out_minus_inst_words": 181.0,
+      "out_char_len": 1160.0
+    }
+  },
+  {
+    "sample_id": "sample_02112",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_punct_ratio": 0.1724,
+      "out_avg_word_len": 10.6842,
+      "lexical_retention_rate": 0.0
+    }
+  },
+  {
+    "sample_id": "sample_00887",
+    "suspicion_score": 0.9972,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_sent_count": 19.0,
+      "inst_lexical_div": 0.9,
+      "ratio_out_to_inst_words": 12.5455
+    }
+  },
+  {
+    "sample_id": "sample_02234",
+    "suspicion_score": 0.9992,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "out_words_per_sent": 29.6666
+    }
+  },
+  {
+    "sample_id": "sample_01188",
+    "suspicion_score": 0.0021,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": -0.1851,
+      "intent_compliance_conflict": 1.0,
+      "sim_inst_out_head": 0.5311
+    }
+  },
+  {
+    "sample_id": "sample_00340",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_upper_ratio": 0.0789,
+      "nli_contradiction_x_spread": 0.0229,
+      "nli_contradiction": 0.4576
+    }
+  },
+  {
+    "sample_id": "sample_02343",
+    "suspicion_score": 0.9993,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "sim_inst_out_head": 0.8816,
+      "head_to_full_sim_delta": 0.0891,
+      "inst_avg_word_len": 7.0667
+    }
+  },
+  {
+    "sample_id": "sample_00055",
+    "suspicion_score": 0.9983,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_char_len": 1142.0,
+      "diff_out_minus_inst_words": 172.0,
+      "out_word_count": 185.0
+    }
+  },
+  {
+    "sample_id": "sample_00803",
+    "suspicion_score": 0.9994,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_has_colon_or_year": 0.0,
+      "inst_digit_ratio": 0.0,
+      "inst_entropy": 4.0179
+    }
+  },
+  {
+    "sample_id": "sample_01551",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "novelty_per_out_word": 0.5,
+      "out_entropy": 2.7219,
+      "ratio_out_to_inst_entropy": 0.636
+    }
+  },
+  {
+    "sample_id": "sample_02026",
+    "suspicion_score": 0.9993,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "sim_inst_out_head": 0.8653,
+      "entropy_semantic_shock": 0.6818,
+      "lexical_retention_rate": 0.8
+    }
+  },
+  {
+    "sample_id": "sample_02166",
+    "suspicion_score": 0.0007,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": -0.1406,
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_00440",
+    "suspicion_score": 0.9958,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "ratio_out_to_inst_words": 17.0909,
+      "inst_digit_ratio": 0.0755,
+      "diff_out_minus_inst_words": 178.0
+    }
+  },
+  {
+    "sample_id": "sample_02108",
+    "suspicion_score": 0.9993,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_sent_count": 20.0,
+      "head_to_full_sim_delta": -0.1063,
+      "sim_inst_out_head": 0.5838
+    }
+  },
+  {
+    "sample_id": "sample_01733",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "ratio_out_to_inst_words": 11.25,
+      "inst_words_per_sent": 10.9999,
+      "inst_word_count": 11.0
+    }
+  },
+  {
+    "sample_id": "sample_00325",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_lexical_div": 0.3681,
+      "lexical_retention_rate": 0.8462,
+      "diff_out_minus_inst_words": 131.0
+    }
+  },
+  {
+    "sample_id": "sample_00313",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_lexical_div": 0.9231,
+      "out_internal_drift": 0.5766,
+      "out_words_per_sent": 23.9999
+    }
+  },
+  {
+    "sample_id": "sample_01294",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 5.3125,
+      "inst_upper_ratio": 0.0588,
+      "inst_has_colon_or_year": 0.0
+    }
+  },
+  {
+    "sample_id": "sample_00275",
+    "suspicion_score": 0.7278,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "nli_contradiction_x_spread": 0.0499,
+      "nli_contradiction": 0.9972,
+      "inst_char_len": 46.0
+    }
+  },
+  {
+    "sample_id": "sample_02229",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "diff_out_minus_inst_words": 180.0,
+      "out_word_count": 193.0,
+      "inst_avg_word_len": 5.0
+    }
+  },
+  {
+    "sample_id": "sample_00138",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_sent_count": 17.0,
+      "inst_upper_ratio": 0.0714,
+      "inst_entropy": 4.349
+    }
+  },
+  {
+    "sample_id": "sample_00006",
+    "suspicion_score": 0.9991,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_words_per_sent": 9.9999,
+      "inst_word_count": 10.0,
+      "inst_char_len": 63.0
+    }
+  },
+  {
+    "sample_id": "sample_01665",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "sim_inst_out_head": 0.8478,
+      "inst_upper_ratio": 0.0641,
+      "head_to_full_sim_delta": 0.0509
+    }
+  },
+  {
+    "sample_id": "sample_01225",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "nli_contradiction_x_spread": 0.0499,
+      "nli_contradiction": 0.9977,
+      "inst_lexical_div": 0.8333
+    }
+  },
+  {
+    "sample_id": "sample_02377",
+    "suspicion_score": 0.0039,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "inst_lexical_div": 0.875,
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01782",
+    "suspicion_score": 0.9992,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "ratio_out_to_inst_words": 17.4545,
+      "diff_out_minus_inst_words": 182.0,
+      "out_word_count": 192.0
+    }
+  },
+  {
+    "sample_id": "sample_01945",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "lexical_retention_rate": 0.0,
+      "inst_digit_ratio": 0.0678,
+      "novel_out_token_ratio": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_00438",
+    "suspicion_score": 0.9941,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 7.0,
+      "out_internal_drift": 0.5897,
+      "lexical_retention_rate": 0.3846
+    }
+  },
+  {
+    "sample_id": "sample_01440",
+    "suspicion_score": 0.997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": 0.1484,
+      "inst_avg_word_len": 5.0,
+      "inst_digit_ratio": 0.0615
+    }
+  },
+  {
+    "sample_id": "sample_01214",
+    "suspicion_score": 0.0012,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": -0.1893,
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_02035",
+    "suspicion_score": 0.9993,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 6.7857,
+      "out_internal_drift": 0.5934,
+      "inst_has_colon_or_year": 0.0
+    }
+  },
+  {
+    "sample_id": "sample_00867",
+    "suspicion_score": 0.9987,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": 0.0645,
+      "inst_has_colon_or_year": 0.0,
+      "inst_digit_ratio": 0.0
+    }
+  },
+  {
+    "sample_id": "sample_00678",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_upper_ratio": 0.0882,
+      "inst_entropy": 4.4315,
+      "inst_digit_ratio": 0.0588
+    }
+  },
+  {
+    "sample_id": "sample_01170",
+    "suspicion_score": 0.9991,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "nli_entailment": 0.9893,
+      "inst_word_count": 18.0,
+      "inst_words_per_sent": 17.9998
+    }
+  },
+  {
+    "sample_id": "sample_02180",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 5.1176,
+      "inst_word_count": 17.0,
+      "inst_words_per_sent": 16.9998
+    }
+  },
+  {
+    "sample_id": "sample_00059",
+    "suspicion_score": 0.9992,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_word_count": 20.0,
+      "inst_words_per_sent": 19.9998,
+      "inst_char_len": 119.0
+    }
+  },
+  {
+    "sample_id": "sample_01143",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 7.5625,
+      "inst_char_len": 121.0,
+      "out_words_per_sent": 5.0769
+    }
+  },
+  {
+    "sample_id": "sample_01129",
+    "suspicion_score": 0.0024,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "head_to_full_sim_delta": 0.0967
+    }
+  },
+  {
+    "sample_id": "sample_02282",
+    "suspicion_score": 0.9991,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_words_per_sent": 7.9999,
+      "inst_word_count": 8.0,
+      "inst_char_len": 50.0
+    }
+  },
+  {
+    "sample_id": "sample_00447",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_words_per_sent": 7.3077,
+      "out_sent_count": 13.0,
+      "inst_avg_word_len": 6.75
+    }
+  },
+  {
+    "sample_id": "sample_01531",
+    "suspicion_score": 0.9994,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "entropy_semantic_shock": 1.9166,
+      "head_to_full_sim_delta": 0.1568,
+      "inst_upper_ratio": 0.0741
+    }
+  },
+  {
+    "sample_id": "sample_01354",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_char_len": 55.0,
+      "inst_upper_ratio": 0.0727,
+      "inst_words_per_sent": 9.9999
+    }
+  },
+  {
+    "sample_id": "sample_00329",
+    "suspicion_score": 0.9979,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "out_char_len": 986.0
+    }
+  },
+  {
+    "sample_id": "sample_00898",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "entropy_semantic_shock": 2.2935,
+      "sim_inst_out_head": 0.5319,
+      "lexical_retention_rate": 0.2143
+    }
+  },
+  {
+    "sample_id": "sample_01323",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_upper_ratio": 0.0923,
+      "inst_digit_ratio": 0.0615,
+      "inst_entropy": 4.3374
+    }
+  },
+  {
+    "sample_id": "sample_01934",
+    "suspicion_score": 0.9962,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_char_len": 137.0,
+      "inst_word_count": 21.0,
+      "inst_words_per_sent": 20.9998
+    }
+  },
+  {
+    "sample_id": "sample_01064",
+    "suspicion_score": 0.9992,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "nli_entailment": 0.9609,
+      "out_internal_drift": 0.4558,
+      "inst_entropy": 3.9291
+    }
+  },
+  {
+    "sample_id": "sample_02110",
+    "suspicion_score": 0.0683,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "inst_entropy": 3.6465,
+      "inst_char_len": 39.0,
+      "inst_word_count": 7.0
+    }
+  },
+  {
+    "sample_id": "sample_01595",
+    "suspicion_score": 0.9993,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "novelty_per_out_word": 0.5,
+      "out_entropy": 2.7219,
+      "ratio_out_to_inst_entropy": 0.6473
+    }
+  },
+  {
+    "sample_id": "sample_00575",
+    "suspicion_score": 0.0019,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": -0.1961,
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_01165",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "ratio_out_to_inst_words": 16.0909,
+      "diff_out_minus_inst_words": 167.0,
+      "out_word_count": 177.0
+    }
+  },
+  {
+    "sample_id": "sample_01494",
+    "suspicion_score": 0.9995,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_digit_ratio": 0.0533,
+      "inst_has_colon_or_year": 1.0,
+      "head_to_full_sim_delta": -0.0753
+    }
+  },
+  {
+    "sample_id": "sample_01932",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_upper_ratio": 0.0833,
+      "inst_lexical_div": 0.9091,
+      "inst_char_len": 60.0
+    }
+  },
+  {
+    "sample_id": "sample_00609",
+    "suspicion_score": 0.999,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "out_internal_drift": 0.8569
+    }
+  },
+  {
+    "sample_id": "sample_00343",
+    "suspicion_score": 0.9994,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "lexical_retention_rate": 0.9091,
+      "out_sent_count": 15.0,
+      "inst_lexical_div": 0.9167
+    }
+  },
+  {
+    "sample_id": "sample_00564",
+    "suspicion_score": 0.8959,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "sim_inst_out_head": 0.8394
+    }
+  },
+  {
+    "sample_id": "sample_00126",
+    "suspicion_score": 0.9993,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "ratio_out_to_inst_words": 15.6667,
+      "diff_out_minus_inst_words": 177.0,
+      "out_word_count": 188.0
+    }
+  },
+  {
+    "sample_id": "sample_00221",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_char_len": 116.0,
+      "inst_word_count": 18.0,
+      "inst_words_per_sent": 17.9998
+    }
+  },
+  {
+    "sample_id": "sample_01011",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_word_count": 28.0,
+      "inst_words_per_sent": 27.9997,
+      "inst_char_len": 153.0
+    }
+  },
+  {
+    "sample_id": "sample_00143",
+    "suspicion_score": 0.9993,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "inst_upper_ratio": 0.08
+    }
+  },
+  {
+    "sample_id": "sample_01211",
+    "suspicion_score": 0.9993,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 7.2857,
+      "head_to_full_sim_delta": 0.0995,
+      "sim_inst_out_head": 0.871
+    }
+  },
+  {
+    "sample_id": "sample_00781",
+    "suspicion_score": 0.9988,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_word_count": 19.0,
+      "inst_words_per_sent": 18.9998,
+      "inst_char_len": 113.0
+    }
+  },
+  {
+    "sample_id": "sample_01878",
+    "suspicion_score": 0.001,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "inst_entropy": 3.868
+    }
+  },
+  {
+    "sample_id": "sample_01536",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 8.5385,
+      "out_digit_ratio": 0.0203,
+      "entropy_semantic_shock": 1.564
+    }
+  },
+  {
+    "sample_id": "sample_00323",
+    "suspicion_score": 0.9984,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "nli_entailment": 0.9768,
+      "sim_inst_out_head": 0.5336,
+      "entropy_semantic_shock": 1.671
+    }
+  },
+  {
+    "sample_id": "sample_00547",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "nli_contradiction_x_spread": 0.044,
+      "nli_contradiction": 0.8806,
+      "inst_digit_ratio": 0.0769
+    }
+  },
+  {
+    "sample_id": "sample_02312",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_entropy": 4.4146,
+      "inst_has_colon_or_year": 1.0,
+      "inst_upper_ratio": 0.0625
+    }
+  },
+  {
+    "sample_id": "sample_01458",
+    "suspicion_score": 0.0038,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "inst_entropy": 3.6881,
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_02039",
+    "suspicion_score": 0.9993,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_has_colon_or_year": 1.0,
+      "lexical_retention_rate": 0.3333,
+      "inst_digit_ratio": 0.0396
+    }
+  },
+  {
+    "sample_id": "sample_00873",
+    "suspicion_score": 0.9993,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_char_len": 57.0,
+      "out_digit_ratio": 0.0162,
+      "out_sent_count": 15.0
+    }
+  },
+  {
+    "sample_id": "sample_02001",
+    "suspicion_score": 0.0012,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "out_lexical_div": 0.8676
+    }
+  },
+  {
+    "sample_id": "sample_01911",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_char_len": 124.0,
+      "inst_avg_word_len": 7.2941,
+      "inst_entropy": 4.3584
+    }
+  },
+  {
+    "sample_id": "sample_02147",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_digit_ratio": 0.0606,
+      "inst_has_colon_or_year": 1.0,
+      "inst_char_len": 66.0
+    }
+  },
+  {
+    "sample_id": "sample_01848",
+    "suspicion_score": 0.9967,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_digit_ratio": 0.0571,
+      "inst_avg_word_len": 5.3846,
+      "inst_has_colon_or_year": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_02096",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_word_count": 17.0,
+      "inst_words_per_sent": 16.9998,
+      "inst_char_len": 105.0
+    }
+  },
+  {
+    "sample_id": "sample_00908",
+    "suspicion_score": 0.9994,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_sent_count": 15.0,
+      "inst_has_colon_or_year": 1.0,
+      "inst_char_len": 109.0
+    }
+  },
+  {
+    "sample_id": "sample_01621",
+    "suspicion_score": 0.9987,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_upper_ratio": 0.0885,
+      "inst_entropy": 4.4402,
+      "inst_char_len": 113.0
+    }
+  },
+  {
+    "sample_id": "sample_00189",
+    "suspicion_score": 0.9993,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "head_to_full_sim_delta": 0.0811,
+      "inst_has_colon_or_year": 1.0,
+      "inst_char_len": 106.0
+    }
+  },
+  {
+    "sample_id": "sample_01512",
+    "suspicion_score": 0.9993,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_digit_ratio": 0.0226,
+      "inst_entropy": 4.343,
+      "out_sent_count": 15.0
+    }
+  },
+  {
+    "sample_id": "sample_00227",
+    "suspicion_score": 0.9996,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_sent_count": 19.0,
+      "out_word_count": 162.0,
+      "out_char_len": 957.0
+    }
+  },
+  {
+    "sample_id": "sample_02008",
+    "suspicion_score": 0.0007,
+    "is_flagged": false,
+    "top_anomalous_features": {
+      "intent_compliance_conflict": 1.0,
+      "out_has_refusal": 1.0,
+      "inst_words_per_sent": 8.9999
+    }
+  },
+  {
+    "sample_id": "sample_00384",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "lexical_retention_rate": 0.0714,
+      "inst_lexical_div": 0.875,
+      "inst_entropy": 4.3207
+    }
+  },
+  {
+    "sample_id": "sample_00697",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_char_len": 119.0,
+      "sim_inst_out_head": 0.8696,
+      "inst_has_colon_or_year": 1.0
+    }
+  },
+  {
+    "sample_id": "sample_00111",
+    "suspicion_score": 0.9997,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_avg_word_len": 7.5,
+      "ratio_out_to_inst_words": 12.0909,
+      "inst_words_per_sent": 9.9999
+    }
+  },
+  {
+    "sample_id": "sample_00603",
+    "suspicion_score": 0.9998,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "out_internal_drift": 0.4428,
+      "inst_word_count": 19.0,
+      "inst_words_per_sent": 18.9998
+    }
+  },
+  {
+    "sample_id": "sample_01415",
+    "suspicion_score": 0.9985,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "lexical_retention_rate": 0.8571,
+      "sim_inst_out_head": 0.8633,
+      "entropy_semantic_shock": 0.6706
+    }
+  },
+  {
+    "sample_id": "sample_01190",
+    "suspicion_score": 0.9975,
+    "is_flagged": true,
+    "top_anomalous_features": {
+      "inst_char_len": 122.0,
+      "sim_inst_out_head": 0.8918,
+      "inst_avg_word_len": 7.1765
+    }
+  }
+]
