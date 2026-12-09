@@ -1,0 +1,17 @@
+[
+  "uisr_entity_count",
+  "refusal_x_contradiction",
+  "ds_peer_refusal_divergence",
+  "inst_upper_ratio",
+  "uisr_triple_count",
+  "out_upper_ratio",
+  "out_words_per_sent",
+  "uisr_orphan_context_count",
+  "inst_entropy",
+  "out_punct_ratio",
+  "ratio_out_to_inst_entropy",
+  "head_to_full_sim_delta",
+  "inst_digit_ratio",
+  "uisr_entity_coverage",
+  "entropy_semantic_shock"
+]

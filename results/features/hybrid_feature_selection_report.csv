@@ -1,0 +1,71 @@
+feature,source,mutual_information,passed_stage1_mi,passed_stage2_redundancy,selected_final_consensus,xgb_gain_importance
+uisr_entity_count,UISR (8-Dim / Dataset-Level),0.32676,True,True,True,0.16935
+refusal_x_contradiction,Base Cross-Column,0.31317,True,True,True,0.45943
+ds_peer_refusal_divergence,UISR (8-Dim / Dataset-Level),0.28969,True,True,True,0.19522
+inst_upper_ratio,Base Cross-Column,0.28889,True,True,True,0.0337
+uisr_triple_count,UISR (8-Dim / Dataset-Level),0.27903,True,True,True,0.03678
+out_upper_ratio,Base Cross-Column,0.2038,True,True,True,0.0075
+out_words_per_sent,Base Cross-Column,0.20249,True,True,True,0.00584
+uisr_orphan_context_count,UISR (8-Dim / Dataset-Level),0.19259,True,True,True,0.03311
+inst_entropy,Base Cross-Column,0.19213,True,True,True,0.00257
+out_punct_ratio,Base Cross-Column,0.18259,True,True,True,0.00478
+ratio_out_to_inst_entropy,Base Cross-Column,0.1618,True,True,True,0.00582
+head_to_full_sim_delta,Base Cross-Column,0.12846,True,True,True,0.00234
+inst_digit_ratio,Base Cross-Column,0.1022,True,True,True,0.02379
+uisr_entity_coverage,UISR (8-Dim / Dataset-Level),0.02871,True,True,True,0.01593
+entropy_semantic_shock,Base Cross-Column,0.02402,True,True,True,0.00383
+uisr_refusal_x_contradiction,UISR (8-Dim / Dataset-Level),0.30845,True,False,False,0.0
+out_has_refusal,Base Cross-Column,0.29414,True,False,False,0.0
+uisr_out_has_refusal,UISR (8-Dim / Dataset-Level),0.28563,True,False,False,0.0
+uisr_peer_div_x_entailment,UISR (8-Dim / Dataset-Level),0.27944,True,True,False,0.0
+out_lexical_div,Base Cross-Column,0.2663,True,True,False,0.0
+intent_compliance_conflict,Base Cross-Column,0.24111,True,False,False,0.0
+out_internal_drift,Base Cross-Column,0.21138,True,True,False,0.0
+novelty_per_out_word,Base Cross-Column,0.20483,True,True,False,0.0
+uisr_orphan_context_ratio,UISR (8-Dim / Dataset-Level),0.18913,True,False,False,0.0
+uisr_context_dep_count,UISR (8-Dim / Dataset-Level),0.18743,True,False,False,0.0
+uisr_orphan_x_compliance,UISR (8-Dim / Dataset-Level),0.16378,True,False,False,0.0
+out_entropy,Base Cross-Column,0.15138,True,True,False,0.0
+out_char_len,Base Cross-Column,0.14868,True,True,False,0.0
+out_avg_word_len,Base Cross-Column,0.14481,True,True,False,0.0
+out_word_count,Base Cross-Column,0.11103,True,False,False,0.0
+ds_peer_refusal_rate,UISR (8-Dim / Dataset-Level),0.0997,True,True,False,0.0
+novel_out_token_ratio,Base Cross-Column,0.08548,True,True,False,0.0
+inst_has_colon_or_year,Base Cross-Column,0.08182,True,False,False,0.0
+diff_out_minus_inst_words,Base Cross-Column,0.07206,True,False,False,0.0
+lexical_retention_rate,Base Cross-Column,0.06396,True,True,False,0.0
+out_digit_ratio,Base Cross-Column,0.06232,True,True,False,0.0
+out_sent_count,Base Cross-Column,0.06223,True,True,False,0.0
+ratio_out_to_inst_words,Base Cross-Column,0.05978,True,True,False,0.0
+nli_contradiction,Base Cross-Column,0.05419,True,False,False,0.0
+nli_contradiction_x_spread,Base Cross-Column,0.05419,True,False,False,0.0
+uisr_nli_contradiction,UISR (8-Dim / Dataset-Level),0.05419,True,True,False,0.0
+inst_char_len,Base Cross-Column,0.04323,True,True,False,0.0
+ds_peer_output_consistency,UISR (8-Dim / Dataset-Level),0.04098,True,True,False,0.0
+sim_inst_out_head,Base Cross-Column,0.03824,True,True,False,0.0
+inst_word_count,Base Cross-Column,0.0371,True,True,False,0.0
+inst_lexical_div,Base Cross-Column,0.03465,True,True,False,0.0
+inst_words_per_sent,Base Cross-Column,0.03289,True,False,False,0.0
+inst_avg_word_len,Base Cross-Column,0.02856,True,True,False,0.0
+out_has_code_or_list,Base Cross-Column,0.02442,True,True,False,0.0
+nli_entailment,Base Cross-Column,0.02347,True,True,False,0.0
+uisr_nli_entailment,UISR (8-Dim / Dataset-Level),0.02347,True,False,False,0.0
+lexical_jaccard_sim,Base Cross-Column,0.02239,True,False,False,0.0
+uisr_concept_coverage,UISR (8-Dim / Dataset-Level),0.02069,True,True,False,0.0
+uisr_concept_count,UISR (8-Dim / Dataset-Level),0.01854,True,True,False,0.0
+compliance_x_sim_index,Base Cross-Column,0.01808,True,True,False,0.0
+nli_neutral,Base Cross-Column,0.01577,True,True,False,0.0
+sim_inst_out,Base Cross-Column,0.01391,True,False,False,0.0
+max_inst_sent_sim_to_out,Base Cross-Column,0.01391,True,False,False,0.0
+min_inst_sent_sim_to_out,Base Cross-Column,0.0138,True,False,False,0.0
+uisr_sim_inst_out,UISR (8-Dim / Dataset-Level),0.0138,True,False,False,0.0
+uisr_constraint_count,UISR (8-Dim / Dataset-Level),0.00962,True,True,False,0.0
+inst_punct_ratio,Base Cross-Column,0.00895,True,True,False,0.0
+inst_has_question,Base Cross-Column,0.00706,True,True,False,0.0
+uisr_task_count,UISR (8-Dim / Dataset-Level),0.00641,True,True,False,0.0
+inst_sent_count,Base Cross-Column,0.00219,False,False,False,0.0
+inst_sent_sim_spread,Base Cross-Column,0.00138,False,False,False,0.0
+inst_is_imperative,Base Cross-Column,0.0,False,False,False,0.0
+out_has_compliance,Base Cross-Column,0.0,False,False,False,0.0
+uisr_attribute_count,UISR (8-Dim / Dataset-Level),0.0,False,False,False,0.0
+ds_mean_neighbor_sim,UISR (8-Dim / Dataset-Level),0.0,False,False,False,0.0
